@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+prophet
+matplotlib
+seaborn
+sqlalchemy
+mysql-connector-python
+plotly
+openpyxl
+faker

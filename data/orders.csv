@@ -1,0 +1,1001 @@
+order_id,order_date,amount,status,quantity,customer,region,product,category
+1,2026-03-04,110000.0,Completed,2,Jeremy Thomas,North,Laptop,Electronics
+8,2025-11-14,55000.0,Completed,1,Brett Rodriguez,Central,Laptop,Electronics
+16,2026-02-07,110000.0,Returned,2,Amber Morris,Central,Laptop,Electronics
+23,2025-11-26,275000.0,Completed,5,Brett Phillips,East,Laptop,Electronics
+43,2025-11-21,55000.0,Returned,1,Kevin Rose,West,Laptop,Electronics
+44,2025-07-13,55000.0,Completed,1,Eric Smith,East,Laptop,Electronics
+47,2025-12-14,55000.0,Completed,1,Daniel Garcia,North,Laptop,Electronics
+51,2025-07-23,165000.0,Completed,3,David Davis,South,Laptop,Electronics
+60,2025-12-18,110000.0,Returned,2,Robert Hernandez,South,Laptop,Electronics
+63,2025-11-26,55000.0,Completed,1,Lynn Howard,South,Laptop,Electronics
+76,2026-02-24,165000.0,Completed,3,David Yoder,Central,Laptop,Electronics
+113,2025-07-21,165000.0,Returned,3,Kevin Grimes,North,Laptop,Electronics
+146,2025-06-15,55000.0,Completed,1,Dana Berg,North,Laptop,Electronics
+159,2025-09-10,275000.0,Completed,5,Elizabeth Holmes,North,Laptop,Electronics
+165,2025-10-31,110000.0,Completed,2,Lisa Jenkins,South,Laptop,Electronics
+171,2025-06-21,275000.0,Completed,5,Jessica Park,North,Laptop,Electronics
+186,2025-07-25,220000.0,Completed,4,Russell Rangel,North,Laptop,Electronics
+224,2026-01-24,110000.0,Returned,2,Natalie Kennedy,South,Laptop,Electronics
+233,2025-09-20,165000.0,Completed,3,Jared Higgins,North,Laptop,Electronics
+240,2025-12-17,220000.0,Completed,4,Michael Ruiz,South,Laptop,Electronics
+248,2026-01-10,275000.0,Returned,5,Tabitha Riley,East,Laptop,Electronics
+264,2025-07-31,275000.0,Cancelled,5,Meghan Walker,North,Laptop,Electronics
+285,2025-10-08,165000.0,Completed,3,Karen Reed,South,Laptop,Electronics
+287,2026-05-06,110000.0,Returned,2,James Rodgers,East,Laptop,Electronics
+291,2025-08-27,275000.0,Completed,5,Chelsea Jones,North,Laptop,Electronics
+292,2025-07-15,55000.0,Returned,1,Heather Gordon,South,Laptop,Electronics
+321,2025-08-17,55000.0,Cancelled,1,Joseph Ramsey,South,Laptop,Electronics
+325,2025-09-09,110000.0,Completed,2,Barbara Lopez,Central,Laptop,Electronics
+339,2026-02-17,220000.0,Completed,4,Joseph Ramsey,South,Laptop,Electronics
+360,2025-12-26,55000.0,Completed,1,Stephen Johnson,North,Laptop,Electronics
+400,2025-09-30,220000.0,Cancelled,4,Matthew Williams MD,Central,Laptop,Electronics
+412,2025-09-12,275000.0,Cancelled,5,David Crawford,West,Laptop,Electronics
+420,2025-07-13,165000.0,Completed,3,Zachary Hamilton,North,Laptop,Electronics
+430,2025-10-04,165000.0,Completed,3,Nicole Becker,North,Laptop,Electronics
+441,2025-11-18,55000.0,Returned,1,Eric Smith,East,Laptop,Electronics
+478,2025-08-06,55000.0,Completed,1,Jennifer Brown,West,Laptop,Electronics
+481,2025-06-11,220000.0,Cancelled,4,Sierra Cooper,South,Laptop,Electronics
+484,2025-08-06,110000.0,Returned,2,Jeremy Thomas,North,Laptop,Electronics
+498,2025-07-07,55000.0,Completed,1,Aaron Jackson,South,Laptop,Electronics
+500,2025-08-03,55000.0,Returned,1,David Crawford,West,Laptop,Electronics
+502,2026-04-21,220000.0,Completed,4,David Davis,South,Laptop,Electronics
+510,2025-07-25,55000.0,Completed,1,Jennifer Brown,West,Laptop,Electronics
+517,2026-03-08,165000.0,Completed,3,Randy Jones,West,Laptop,Electronics
+519,2026-05-10,275000.0,Returned,5,Renee Weiss,West,Laptop,Electronics
+521,2025-11-29,275000.0,Returned,5,Shelby Mcconnell,East,Laptop,Electronics
+539,2026-02-28,165000.0,Completed,3,Michael Farrell,Central,Laptop,Electronics
+550,2026-05-29,55000.0,Cancelled,1,Jason Martin,North,Laptop,Electronics
+565,2025-09-19,165000.0,Returned,3,Jessica Saunders,East,Laptop,Electronics
+600,2026-03-04,110000.0,Completed,2,Chelsea Jones,North,Laptop,Electronics
+603,2025-06-03,220000.0,Returned,4,Joseph Ramsey,South,Laptop,Electronics
+611,2025-10-14,165000.0,Returned,3,Christopher Harvey,East,Laptop,Electronics
+641,2026-02-11,275000.0,Completed,5,Angel Walker,North,Laptop,Electronics
+642,2025-11-26,55000.0,Returned,1,Alyssa Maxwell,Central,Laptop,Electronics
+645,2026-03-02,275000.0,Cancelled,5,Manuel Smith,West,Laptop,Electronics
+649,2026-02-18,275000.0,Returned,5,Brandon Elliott,South,Laptop,Electronics
+657,2025-12-05,55000.0,Completed,1,Randy Jones,West,Laptop,Electronics
+661,2026-01-21,55000.0,Completed,1,Kevin Fuller,South,Laptop,Electronics
+663,2025-12-16,110000.0,Cancelled,2,Jennifer Oneill,Central,Laptop,Electronics
+683,2026-03-05,55000.0,Completed,1,Kimberly Pena,East,Laptop,Electronics
+695,2025-08-02,220000.0,Completed,4,James Thomas,West,Laptop,Electronics
+716,2026-01-11,55000.0,Completed,1,Jessica Miranda,North,Laptop,Electronics
+751,2026-05-08,165000.0,Completed,3,Jessica Park,North,Laptop,Electronics
+761,2025-11-03,220000.0,Cancelled,4,Angel Walker,North,Laptop,Electronics
+763,2026-02-19,220000.0,Completed,4,Brandon Ford,South,Laptop,Electronics
+768,2026-03-04,275000.0,Completed,5,Alex Adams,East,Laptop,Electronics
+785,2025-11-25,55000.0,Completed,1,Dwayne Smith,West,Laptop,Electronics
+795,2025-09-09,165000.0,Completed,3,Calvin Vasquez,East,Laptop,Electronics
+809,2026-01-18,165000.0,Completed,3,Nicole Becker,North,Laptop,Electronics
+814,2026-02-10,165000.0,Completed,3,Karl Davis,West,Laptop,Electronics
+818,2025-12-17,165000.0,Completed,3,Mark Moyer,Central,Laptop,Electronics
+819,2025-09-02,220000.0,Cancelled,4,Jennifer Brown,West,Laptop,Electronics
+840,2026-02-07,55000.0,Completed,1,Darrell Jones,North,Laptop,Electronics
+846,2025-07-13,110000.0,Completed,2,Natasha Petersen,North,Laptop,Electronics
+847,2025-06-23,220000.0,Completed,4,Sean Lewis,East,Laptop,Electronics
+858,2026-03-15,110000.0,Completed,2,Karina Friedman,Central,Laptop,Electronics
+859,2025-06-08,110000.0,Cancelled,2,Steven Nash,South,Laptop,Electronics
+863,2025-10-13,220000.0,Completed,4,Benjamin Allison,Central,Laptop,Electronics
+875,2026-03-23,165000.0,Completed,3,Tracy Mcdonald,East,Laptop,Electronics
+876,2026-03-17,220000.0,Returned,4,Jonathan Perry,West,Laptop,Electronics
+879,2025-11-16,110000.0,Completed,2,Danielle Rivera,South,Laptop,Electronics
+897,2026-02-26,165000.0,Cancelled,3,Kevin Grimes,North,Laptop,Electronics
+898,2026-04-30,165000.0,Completed,3,Megan Simmons,North,Laptop,Electronics
+902,2025-07-09,110000.0,Cancelled,2,Maria Maldonado,North,Laptop,Electronics
+905,2025-12-10,165000.0,Cancelled,3,Heather Chavez,Central,Laptop,Electronics
+908,2026-02-13,55000.0,Completed,1,Karina Friedman,Central,Laptop,Electronics
+922,2026-05-22,275000.0,Returned,5,Brett Rodriguez,Central,Laptop,Electronics
+940,2025-09-30,220000.0,Completed,4,Anthony Blake,Central,Laptop,Electronics
+945,2026-04-14,220000.0,Cancelled,4,Timothy Martin,West,Laptop,Electronics
+947,2025-09-25,220000.0,Completed,4,Jacqueline Goodman,East,Laptop,Electronics
+949,2025-11-19,110000.0,Completed,2,Timothy Martin,West,Laptop,Electronics
+959,2025-12-21,220000.0,Cancelled,4,Timothy Arnold,South,Laptop,Electronics
+962,2026-05-12,275000.0,Cancelled,5,Dylan Black,Central,Laptop,Electronics
+978,2025-07-19,110000.0,Completed,2,Randy Jones,West,Laptop,Electronics
+993,2025-11-01,220000.0,Completed,4,Jessica Saunders,East,Laptop,Electronics
+996,2026-01-10,110000.0,Completed,2,Joseph Williams,South,Laptop,Electronics
+1000,2026-04-17,220000.0,Completed,4,Trevor Ellis,Central,Laptop,Electronics
+6,2026-02-23,22000.0,Returned,1,Richard Scott,North,Smartphone,Electronics
+13,2026-04-12,22000.0,Cancelled,1,David Yoder,Central,Smartphone,Electronics
+14,2025-10-04,44000.0,Completed,2,Danielle Rivera,South,Smartphone,Electronics
+24,2025-08-12,110000.0,Completed,5,Samantha Wood DVM,West,Smartphone,Electronics
+32,2025-12-10,22000.0,Returned,1,Susan Mcdaniel,East,Smartphone,Electronics
+67,2025-12-27,88000.0,Cancelled,4,Jamie Peterson,Central,Smartphone,Electronics
+116,2026-03-02,88000.0,Completed,4,Kevin Rose,West,Smartphone,Electronics
+118,2025-10-23,22000.0,Completed,1,Robert Hernandez,South,Smartphone,Electronics
+121,2025-12-26,110000.0,Completed,5,David Pope,South,Smartphone,Electronics
+124,2026-02-10,110000.0,Completed,5,Lindsay Flores,East,Smartphone,Electronics
+132,2025-11-11,88000.0,Completed,4,Karina Friedman,Central,Smartphone,Electronics
+137,2026-05-23,66000.0,Returned,3,Evelyn Diaz,West,Smartphone,Electronics
+153,2025-08-17,110000.0,Completed,5,Jennifer Oneill,Central,Smartphone,Electronics
+156,2026-05-03,44000.0,Completed,2,Trevor Ellis,Central,Smartphone,Electronics
+173,2025-11-03,44000.0,Completed,2,Hector Hall,Central,Smartphone,Electronics
+181,2025-06-22,22000.0,Completed,1,Caitlin Holland,North,Smartphone,Electronics
+183,2025-08-20,88000.0,Completed,4,Melissa Garrison,West,Smartphone,Electronics
+194,2025-12-31,44000.0,Completed,2,Kelsey Adams,East,Smartphone,Electronics
+206,2026-04-25,44000.0,Completed,2,Kathryn Smith,Central,Smartphone,Electronics
+207,2025-07-06,44000.0,Returned,2,Travis Alexander,West,Smartphone,Electronics
+227,2026-04-02,66000.0,Cancelled,3,James Jackson,North,Smartphone,Electronics
+231,2025-08-15,22000.0,Returned,1,Noah Hammond,Central,Smartphone,Electronics
+258,2026-04-11,44000.0,Completed,2,Austin Ortiz,Central,Smartphone,Electronics
+261,2025-07-15,88000.0,Completed,4,David Crawford,West,Smartphone,Electronics
+280,2025-11-02,110000.0,Completed,5,Alex Adams,East,Smartphone,Electronics
+288,2025-09-15,22000.0,Returned,1,Linda Fox MD,East,Smartphone,Electronics
+305,2026-01-21,22000.0,Returned,1,Steven Nash,South,Smartphone,Electronics
+308,2025-11-11,88000.0,Completed,4,Lynn Howard,South,Smartphone,Electronics
+330,2026-02-22,66000.0,Cancelled,3,Aaron Jordan,South,Smartphone,Electronics
+335,2025-09-20,22000.0,Returned,1,Jared Higgins,North,Smartphone,Electronics
+340,2025-11-08,66000.0,Cancelled,3,Heather Gordon,South,Smartphone,Electronics
+342,2026-03-16,88000.0,Completed,4,Michael Farrell,Central,Smartphone,Electronics
+349,2026-05-02,110000.0,Cancelled,5,Toni Lopez,North,Smartphone,Electronics
+351,2025-07-25,44000.0,Completed,2,James Cannon,South,Smartphone,Electronics
+353,2025-07-26,44000.0,Returned,2,Tonya Harvey,Central,Smartphone,Electronics
+359,2025-12-29,66000.0,Returned,3,Dr. Jack Morris MD,North,Smartphone,Electronics
+361,2026-04-21,22000.0,Cancelled,1,Brandon Elliott,South,Smartphone,Electronics
+366,2025-12-04,66000.0,Completed,3,Stephen Johnson,North,Smartphone,Electronics
+377,2026-02-18,66000.0,Cancelled,3,Pamela Garcia,South,Smartphone,Electronics
+383,2025-12-13,110000.0,Cancelled,5,Cheryl Jones,South,Smartphone,Electronics
+406,2026-02-03,22000.0,Completed,1,Katie Garza,North,Smartphone,Electronics
+411,2025-07-27,88000.0,Cancelled,4,Felicia Burnett,Central,Smartphone,Electronics
+425,2025-07-12,88000.0,Completed,4,Kristen Sanchez,East,Smartphone,Electronics
+444,2026-03-21,44000.0,Completed,2,Ashley Ellis,South,Smartphone,Electronics
+459,2026-02-13,44000.0,Completed,2,Robert Hernandez,South,Smartphone,Electronics
+469,2025-07-12,110000.0,Completed,5,Stephanie James,South,Smartphone,Electronics
+472,2026-02-21,66000.0,Completed,3,Trevor Ellis,Central,Smartphone,Electronics
+491,2026-02-19,22000.0,Completed,1,Caitlin Holland,North,Smartphone,Electronics
+496,2025-08-23,88000.0,Cancelled,4,Matthew Simpson,South,Smartphone,Electronics
+518,2025-08-25,88000.0,Cancelled,4,Nathan Mccoy,West,Smartphone,Electronics
+524,2026-01-10,44000.0,Completed,2,Erin Williams,South,Smartphone,Electronics
+537,2026-02-25,110000.0,Cancelled,5,Brandon Elliott,South,Smartphone,Electronics
+545,2026-04-15,88000.0,Completed,4,Rita Herman,North,Smartphone,Electronics
+558,2025-06-01,66000.0,Completed,3,Jordan Wilson,Central,Smartphone,Electronics
+563,2025-11-06,88000.0,Completed,4,Jared Higgins,North,Smartphone,Electronics
+569,2025-07-30,88000.0,Completed,4,Michael Ruiz,South,Smartphone,Electronics
+571,2025-08-15,66000.0,Completed,3,Patrick Stewart,Central,Smartphone,Electronics
+578,2026-01-05,22000.0,Cancelled,1,Tabitha Riley,East,Smartphone,Electronics
+581,2025-10-07,44000.0,Cancelled,2,Tammy House,North,Smartphone,Electronics
+582,2025-06-20,110000.0,Returned,5,Karina Friedman,Central,Smartphone,Electronics
+587,2025-12-01,22000.0,Returned,1,Joseph Gonzalez,South,Smartphone,Electronics
+588,2026-01-04,110000.0,Completed,5,Jessica Carpenter,East,Smartphone,Electronics
+592,2025-08-05,110000.0,Completed,5,Tracey Brown,West,Smartphone,Electronics
+599,2025-08-02,22000.0,Returned,1,Richard Scott,North,Smartphone,Electronics
+601,2025-08-15,110000.0,Completed,5,Mark Moyer,Central,Smartphone,Electronics
+619,2025-09-23,88000.0,Completed,4,Jason Martin,North,Smartphone,Electronics
+622,2026-05-07,44000.0,Cancelled,2,Jennifer Brown,West,Smartphone,Electronics
+650,2026-02-16,22000.0,Cancelled,1,John Ramirez,Central,Smartphone,Electronics
+653,2025-09-07,66000.0,Returned,3,Dylan Black,Central,Smartphone,Electronics
+655,2025-12-03,22000.0,Completed,1,Brandon Ford,South,Smartphone,Electronics
+659,2026-04-07,110000.0,Completed,5,Tabitha Riley,East,Smartphone,Electronics
+676,2025-07-20,22000.0,Completed,1,Luis Lopez,East,Smartphone,Electronics
+684,2025-07-04,110000.0,Cancelled,5,Timothy Arnold,South,Smartphone,Electronics
+690,2026-02-16,44000.0,Returned,2,Valerie Parker,West,Smartphone,Electronics
+706,2025-12-06,88000.0,Returned,4,Eddie Jones,Central,Smartphone,Electronics
+722,2025-06-06,22000.0,Completed,1,Matthew Williams MD,Central,Smartphone,Electronics
+725,2025-08-29,88000.0,Returned,4,Randy Jones,West,Smartphone,Electronics
+726,2025-09-05,66000.0,Completed,3,Amanda Gordon DDS,South,Smartphone,Electronics
+727,2026-03-12,22000.0,Completed,1,Pamela Garcia,South,Smartphone,Electronics
+728,2026-04-25,44000.0,Completed,2,Jason Martin,North,Smartphone,Electronics
+736,2025-06-09,110000.0,Completed,5,Susan Mcdaniel,East,Smartphone,Electronics
+741,2026-03-18,66000.0,Completed,3,Tiffany Jones,South,Smartphone,Electronics
+744,2025-08-25,44000.0,Completed,2,Jennifer Oneill,Central,Smartphone,Electronics
+764,2025-11-06,88000.0,Completed,4,Ashley Nelson,North,Smartphone,Electronics
+777,2025-11-19,88000.0,Cancelled,4,Alyssa Maxwell,Central,Smartphone,Electronics
+780,2025-07-09,88000.0,Completed,4,Nicholas Long,South,Smartphone,Electronics
+790,2025-10-05,66000.0,Completed,3,Kevin Rose,West,Smartphone,Electronics
+792,2026-01-13,22000.0,Completed,1,Richard Russell,South,Smartphone,Electronics
+807,2025-07-05,44000.0,Cancelled,2,Jason Martin,North,Smartphone,Electronics
+817,2025-12-25,22000.0,Cancelled,1,Adam Moss,Central,Smartphone,Electronics
+827,2026-03-28,88000.0,Completed,4,Evelyn Diaz,West,Smartphone,Electronics
+839,2025-08-02,44000.0,Cancelled,2,Elizabeth Tyler,Central,Smartphone,Electronics
+861,2026-04-19,110000.0,Completed,5,Joseph Gonzalez,South,Smartphone,Electronics
+878,2026-03-14,44000.0,Completed,2,Travis Alexander,West,Smartphone,Electronics
+882,2025-08-28,44000.0,Returned,2,Matthew Simpson,South,Smartphone,Electronics
+883,2025-06-12,66000.0,Completed,3,Ashley Ellis,South,Smartphone,Electronics
+914,2025-09-21,110000.0,Completed,5,Nicholas Long,South,Smartphone,Electronics
+935,2026-05-08,22000.0,Completed,1,Stephen Johnson,North,Smartphone,Electronics
+938,2026-01-14,110000.0,Completed,5,Julie Myers,Central,Smartphone,Electronics
+957,2025-08-17,22000.0,Completed,1,Jill Patrick,North,Smartphone,Electronics
+966,2025-07-06,88000.0,Completed,4,Jonathan Wall,East,Smartphone,Electronics
+968,2025-12-15,22000.0,Returned,1,Amanda Gordon DDS,South,Smartphone,Electronics
+972,2026-02-26,88000.0,Completed,4,Laurie Matthews,West,Smartphone,Electronics
+974,2025-11-20,22000.0,Cancelled,1,Tonya Harvey,Central,Smartphone,Electronics
+975,2025-12-13,66000.0,Cancelled,3,Nicole Becker,North,Smartphone,Electronics
+984,2025-10-01,44000.0,Completed,2,Emily Nunez,West,Smartphone,Electronics
+4,2025-07-22,2495.0,Cancelled,5,Angel Walker,North,T-Shirt,Clothing
+45,2026-05-10,1497.0,Completed,3,Adam Moss,Central,T-Shirt,Clothing
+48,2026-01-14,2495.0,Completed,5,Patrick Stewart,Central,T-Shirt,Clothing
+50,2025-09-20,499.0,Completed,1,Aaron Jordan,South,T-Shirt,Clothing
+54,2026-01-18,998.0,Completed,2,Zachary Hamilton,North,T-Shirt,Clothing
+57,2025-06-10,499.0,Returned,1,Robert Zamora,East,T-Shirt,Clothing
+80,2025-08-16,499.0,Completed,1,Maria Maldonado,North,T-Shirt,Clothing
+83,2026-01-12,499.0,Completed,1,Jason Lee,East,T-Shirt,Clothing
+87,2026-03-07,499.0,Completed,1,Evelyn Diaz,West,T-Shirt,Clothing
+94,2025-09-23,1996.0,Returned,4,Dana Berg,North,T-Shirt,Clothing
+99,2025-12-05,998.0,Returned,2,David Diaz,North,T-Shirt,Clothing
+100,2025-06-24,998.0,Completed,2,Eddie Jones,Central,T-Shirt,Clothing
+160,2026-05-20,1996.0,Completed,4,Emily Nunez,West,T-Shirt,Clothing
+190,2026-03-04,1996.0,Cancelled,4,Robert Garcia,Central,T-Shirt,Clothing
+221,2025-09-10,1996.0,Completed,4,Hector Hall,Central,T-Shirt,Clothing
+225,2025-07-19,499.0,Returned,1,John Thomas,West,T-Shirt,Clothing
+236,2025-07-03,499.0,Cancelled,1,Jeffrey Wood,North,T-Shirt,Clothing
+238,2026-04-26,998.0,Returned,2,Megan Le,East,T-Shirt,Clothing
+251,2025-07-04,499.0,Completed,1,Alicia Simpson,Central,T-Shirt,Clothing
+253,2025-10-01,499.0,Completed,1,David Davis,South,T-Shirt,Clothing
+267,2026-05-22,499.0,Completed,1,Donna Bender,West,T-Shirt,Clothing
+271,2026-04-13,1996.0,Completed,4,Tiffany Jones,South,T-Shirt,Clothing
+282,2026-03-29,2495.0,Completed,5,Nicholas Long,South,T-Shirt,Clothing
+283,2026-02-02,998.0,Cancelled,2,Eric Smith,East,T-Shirt,Clothing
+284,2025-07-23,499.0,Completed,1,Kevin Rose,West,T-Shirt,Clothing
+304,2025-09-18,1996.0,Completed,4,Manuel Smith,West,T-Shirt,Clothing
+319,2026-05-20,998.0,Cancelled,2,Katie Garza,North,T-Shirt,Clothing
+323,2025-06-12,1497.0,Completed,3,Dwayne Smith,West,T-Shirt,Clothing
+334,2025-11-12,1497.0,Completed,3,Matthew Allen,South,T-Shirt,Clothing
+343,2025-10-27,2495.0,Returned,5,Jared Higgins,North,T-Shirt,Clothing
+348,2025-07-15,499.0,Cancelled,1,Nicole Becker,North,T-Shirt,Clothing
+352,2026-05-01,2495.0,Completed,5,Jason Lee,East,T-Shirt,Clothing
+367,2025-06-01,499.0,Completed,1,Dr. Jack Morris MD,North,T-Shirt,Clothing
+382,2026-01-01,998.0,Completed,2,Robert Hernandez,South,T-Shirt,Clothing
+386,2026-01-28,998.0,Completed,2,Tracey Brown,West,T-Shirt,Clothing
+397,2025-06-02,1497.0,Returned,3,Barbara Lopez,Central,T-Shirt,Clothing
+398,2025-11-18,1996.0,Completed,4,Tracy Mcdonald,East,T-Shirt,Clothing
+407,2025-08-08,2495.0,Cancelled,5,Connie Johnson,North,T-Shirt,Clothing
+413,2026-05-09,1497.0,Returned,3,John Richard,North,T-Shirt,Clothing
+446,2025-07-31,1996.0,Completed,4,Shelby Garcia,Central,T-Shirt,Clothing
+450,2026-02-05,1996.0,Cancelled,4,Joshua Simpson,North,T-Shirt,Clothing
+454,2026-01-24,499.0,Returned,1,Kendra Pugh,East,T-Shirt,Clothing
+458,2025-06-24,1497.0,Cancelled,3,Luis Lopez,East,T-Shirt,Clothing
+462,2025-10-30,2495.0,Completed,5,Timothy Arnold,South,T-Shirt,Clothing
+465,2025-07-24,1497.0,Completed,3,Jeremy Thomas,North,T-Shirt,Clothing
+468,2026-05-23,1996.0,Cancelled,4,Matthew Allen,South,T-Shirt,Clothing
+470,2025-07-02,998.0,Completed,2,James Thomas,West,T-Shirt,Clothing
+476,2025-06-11,998.0,Cancelled,2,Joseph Gonzalez,South,T-Shirt,Clothing
+494,2025-10-18,1996.0,Cancelled,4,Richard Scott,North,T-Shirt,Clothing
+512,2026-01-22,2495.0,Cancelled,5,Natalie Kennedy,South,T-Shirt,Clothing
+528,2026-04-22,2495.0,Completed,5,Anthony Blake,Central,T-Shirt,Clothing
+552,2025-06-23,499.0,Returned,1,Matthew Williams MD,Central,T-Shirt,Clothing
+553,2025-10-15,1497.0,Completed,3,Christopher Harvey,East,T-Shirt,Clothing
+564,2025-08-25,1996.0,Completed,4,Samantha Wood DVM,West,T-Shirt,Clothing
+573,2025-12-21,1996.0,Cancelled,4,Megan Boyd,West,T-Shirt,Clothing
+580,2025-09-02,1497.0,Cancelled,3,Jill Patrick,North,T-Shirt,Clothing
+590,2025-07-27,998.0,Returned,2,Kathryn Smith,Central,T-Shirt,Clothing
+610,2025-10-24,1996.0,Cancelled,4,Heather Chavez,Central,T-Shirt,Clothing
+633,2026-05-23,499.0,Completed,1,Megan Simmons,North,T-Shirt,Clothing
+635,2026-03-01,998.0,Completed,2,Cheryl Jones,South,T-Shirt,Clothing
+667,2026-03-15,499.0,Cancelled,1,Scott Roberson,North,T-Shirt,Clothing
+681,2025-06-01,1996.0,Returned,4,William Munoz,West,T-Shirt,Clothing
+708,2026-01-02,1996.0,Returned,4,Eric Jones,North,T-Shirt,Clothing
+729,2025-11-04,2495.0,Completed,5,Sean Lewis,East,T-Shirt,Clothing
+737,2026-03-08,1497.0,Completed,3,David Crawford,West,T-Shirt,Clothing
+745,2025-09-29,1497.0,Completed,3,Donna Bender,West,T-Shirt,Clothing
+749,2026-02-19,1996.0,Completed,4,Diane Collins,Central,T-Shirt,Clothing
+750,2026-01-08,1497.0,Returned,3,David Diaz,North,T-Shirt,Clothing
+752,2025-12-30,998.0,Returned,2,David Barnes,West,T-Shirt,Clothing
+755,2026-03-29,499.0,Cancelled,1,Karina Friedman,Central,T-Shirt,Clothing
+773,2026-01-19,998.0,Completed,2,John Thomas,West,T-Shirt,Clothing
+775,2025-11-18,2495.0,Completed,5,Karina Friedman,Central,T-Shirt,Clothing
+784,2025-06-12,2495.0,Returned,5,Lisa Jenkins,South,T-Shirt,Clothing
+796,2025-10-30,1996.0,Completed,4,Jonathan Wall,East,T-Shirt,Clothing
+801,2026-03-17,1996.0,Completed,4,James Murphy,West,T-Shirt,Clothing
+804,2026-03-20,499.0,Cancelled,1,Ernest Blevins,Central,T-Shirt,Clothing
+806,2026-04-03,998.0,Completed,2,Jennifer Oneill,Central,T-Shirt,Clothing
+824,2026-02-14,2495.0,Completed,5,Alex Adams,East,T-Shirt,Clothing
+829,2026-02-22,499.0,Completed,1,Lindsay Flores,East,T-Shirt,Clothing
+830,2025-08-04,499.0,Completed,1,Pamela Garcia,South,T-Shirt,Clothing
+838,2025-11-14,1497.0,Completed,3,James Holder,West,T-Shirt,Clothing
+842,2026-05-30,499.0,Cancelled,1,Jill Patrick,North,T-Shirt,Clothing
+868,2026-03-15,1996.0,Returned,4,Jessica Miranda,North,T-Shirt,Clothing
+900,2026-05-23,499.0,Completed,1,Christopher Little,North,T-Shirt,Clothing
+906,2025-06-06,2495.0,Completed,5,Tabitha Riley,East,T-Shirt,Clothing
+912,2026-04-07,1497.0,Completed,3,Daniel Williams,West,T-Shirt,Clothing
+913,2025-11-11,2495.0,Completed,5,Matthew Simpson,South,T-Shirt,Clothing
+917,2026-03-02,1996.0,Returned,4,Kristen Sanchez,East,T-Shirt,Clothing
+953,2025-07-03,1497.0,Returned,3,Eric Montoya,South,T-Shirt,Clothing
+954,2026-01-23,1996.0,Completed,4,James Holder,West,T-Shirt,Clothing
+967,2026-05-11,2495.0,Completed,5,Edwin Perry,East,T-Shirt,Clothing
+979,2025-06-10,2495.0,Cancelled,5,Tina Wheeler DVM,East,T-Shirt,Clothing
+999,2025-11-22,1497.0,Completed,3,Jessica Carpenter,East,T-Shirt,Clothing
+5,2026-03-30,5196.0,Returned,4,Randy Jones,West,Jeans,Clothing
+10,2026-02-18,6495.0,Returned,5,Jordan Wilson,Central,Jeans,Clothing
+12,2026-02-14,1299.0,Returned,1,Travis Alexander,West,Jeans,Clothing
+19,2025-09-26,3897.0,Completed,3,Todd Cannon,East,Jeans,Clothing
+25,2025-06-13,5196.0,Completed,4,Nathan Mccoy,West,Jeans,Clothing
+26,2025-08-22,6495.0,Cancelled,5,Benjamin Allison,Central,Jeans,Clothing
+34,2026-05-02,6495.0,Completed,5,David Crawford,West,Jeans,Clothing
+52,2025-07-03,1299.0,Completed,1,Joseph Williams,South,Jeans,Clothing
+79,2026-05-22,6495.0,Returned,5,Tammy House,North,Jeans,Clothing
+82,2025-06-13,3897.0,Completed,3,Susan Mcdaniel,East,Jeans,Clothing
+90,2025-07-01,1299.0,Returned,1,Diane Collins,Central,Jeans,Clothing
+95,2025-10-05,3897.0,Cancelled,3,Lauren Jones,South,Jeans,Clothing
+96,2025-09-04,3897.0,Returned,3,David Barnes,West,Jeans,Clothing
+114,2025-08-30,5196.0,Completed,4,Jared Higgins,North,Jeans,Clothing
+119,2025-07-14,1299.0,Cancelled,1,Jessica Saunders,East,Jeans,Clothing
+120,2025-06-26,2598.0,Returned,2,Todd Cannon,East,Jeans,Clothing
+126,2025-10-26,1299.0,Cancelled,1,Daniel Williams,West,Jeans,Clothing
+127,2025-08-13,1299.0,Completed,1,Patrick Stewart,Central,Jeans,Clothing
+145,2026-04-27,5196.0,Returned,4,Tonya Harvey,Central,Jeans,Clothing
+152,2026-03-23,1299.0,Completed,1,Kevin Rose,West,Jeans,Clothing
+154,2026-03-07,5196.0,Completed,4,Jordan Wilson,Central,Jeans,Clothing
+172,2025-06-11,2598.0,Completed,2,Robert Garcia,Central,Jeans,Clothing
+178,2025-11-02,3897.0,Cancelled,3,Stephanie Boyle,East,Jeans,Clothing
+179,2025-10-12,5196.0,Completed,4,Hector Hall,Central,Jeans,Clothing
+180,2025-08-11,2598.0,Completed,2,Jason Cannon,East,Jeans,Clothing
+200,2025-12-23,6495.0,Completed,5,Rita Herman,North,Jeans,Clothing
+218,2025-06-27,2598.0,Cancelled,2,Kelsey Adams,East,Jeans,Clothing
+219,2026-05-02,5196.0,Completed,4,Nicholas Davis,East,Jeans,Clothing
+244,2025-12-29,5196.0,Returned,4,James Thomas,West,Jeans,Clothing
+245,2025-09-10,5196.0,Cancelled,4,Jessica Miranda,North,Jeans,Clothing
+249,2026-04-23,6495.0,Completed,5,Brandon Elliott,South,Jeans,Clothing
+250,2026-03-28,6495.0,Completed,5,Megan Simmons,North,Jeans,Clothing
+274,2026-02-03,3897.0,Completed,3,Tammy House,North,Jeans,Clothing
+279,2025-10-12,2598.0,Cancelled,2,Jillian Parker,North,Jeans,Clothing
+281,2025-10-11,2598.0,Completed,2,Tiffany Jones,South,Jeans,Clothing
+301,2026-03-21,5196.0,Completed,4,Stephen Johnson,North,Jeans,Clothing
+333,2025-10-14,3897.0,Completed,3,Katie Garza,North,Jeans,Clothing
+345,2025-12-12,5196.0,Cancelled,4,Jessica Miranda,North,Jeans,Clothing
+364,2026-03-21,3897.0,Cancelled,3,Elizabeth Tyler,Central,Jeans,Clothing
+391,2026-04-22,3897.0,Cancelled,3,Meghan Walker,North,Jeans,Clothing
+401,2026-05-02,5196.0,Completed,4,Manuel Smith,West,Jeans,Clothing
+402,2026-02-18,1299.0,Completed,1,Manuel Smith,West,Jeans,Clothing
+421,2026-05-17,1299.0,Cancelled,1,Jessica Carpenter,East,Jeans,Clothing
+426,2026-01-27,1299.0,Completed,1,Cheryl Jones,South,Jeans,Clothing
+429,2026-04-29,3897.0,Completed,3,Rose Parks,Central,Jeans,Clothing
+471,2026-05-10,3897.0,Cancelled,3,Pamela Garcia,South,Jeans,Clothing
+497,2025-07-07,2598.0,Cancelled,2,Heather Gordon,South,Jeans,Clothing
+523,2026-03-31,1299.0,Cancelled,1,Valerie Parker,West,Jeans,Clothing
+526,2025-07-19,5196.0,Cancelled,4,Sharon Stark,West,Jeans,Clothing
+533,2026-01-07,3897.0,Cancelled,3,Jordan Wilson,Central,Jeans,Clothing
+534,2025-07-23,3897.0,Completed,3,Brandon Ford,South,Jeans,Clothing
+535,2025-09-30,5196.0,Completed,4,Anthony Blake,Central,Jeans,Clothing
+541,2026-03-26,6495.0,Completed,5,Amber Rice,South,Jeans,Clothing
+561,2026-01-05,2598.0,Cancelled,2,Nathan Mccoy,West,Jeans,Clothing
+572,2025-07-27,2598.0,Completed,2,Chelsea Jones,North,Jeans,Clothing
+579,2025-06-19,6495.0,Cancelled,5,Dr. Jack Morris MD,North,Jeans,Clothing
+595,2025-06-04,1299.0,Completed,1,Brett Rodriguez,Central,Jeans,Clothing
+625,2025-11-15,1299.0,Returned,1,Amber Rice,South,Jeans,Clothing
+643,2025-09-11,1299.0,Completed,1,David Diaz,North,Jeans,Clothing
+644,2025-08-12,6495.0,Returned,5,Calvin Vasquez,East,Jeans,Clothing
+651,2025-08-18,2598.0,Cancelled,2,Jill Patrick,North,Jeans,Clothing
+660,2026-04-02,6495.0,Returned,5,Sean Morgan,East,Jeans,Clothing
+669,2025-12-29,1299.0,Completed,1,Noah Hammond,Central,Jeans,Clothing
+705,2026-01-31,5196.0,Completed,4,Pamela Garcia,South,Jeans,Clothing
+713,2026-03-17,3897.0,Completed,3,Jessica Miranda,North,Jeans,Clothing
+735,2025-11-28,2598.0,Completed,2,Anthony Blake,Central,Jeans,Clothing
+756,2026-04-30,3897.0,Completed,3,Patricia House,Central,Jeans,Clothing
+757,2025-11-23,6495.0,Completed,5,Eric Smith,East,Jeans,Clothing
+765,2026-02-16,2598.0,Cancelled,2,Nicholas Long,South,Jeans,Clothing
+782,2025-12-23,5196.0,Completed,4,Richard Russell,South,Jeans,Clothing
+788,2025-10-16,2598.0,Completed,2,Richard Russell,South,Jeans,Clothing
+794,2026-04-15,6495.0,Returned,5,Heather Chavez,Central,Jeans,Clothing
+802,2026-02-25,2598.0,Returned,2,Shelby Mcconnell,East,Jeans,Clothing
+850,2025-08-09,3897.0,Cancelled,3,James Holder,West,Jeans,Clothing
+866,2026-01-17,1299.0,Completed,1,Kevin Fuller,South,Jeans,Clothing
+870,2026-01-12,5196.0,Completed,4,Donna Cardenas,Central,Jeans,Clothing
+874,2026-01-02,3897.0,Returned,3,Luis Lopez,East,Jeans,Clothing
+887,2025-10-13,2598.0,Completed,2,Aaron Jackson,South,Jeans,Clothing
+901,2026-02-26,3897.0,Cancelled,3,Eric Jones,North,Jeans,Clothing
+911,2025-10-26,2598.0,Completed,2,Chelsea Jones,North,Jeans,Clothing
+929,2025-12-31,2598.0,Completed,2,James Rodgers,East,Jeans,Clothing
+965,2025-11-27,2598.0,Completed,2,Amber Rice,South,Jeans,Clothing
+981,2026-04-07,1299.0,Returned,1,Lynn Howard,South,Jeans,Clothing
+992,2025-11-20,2598.0,Completed,2,Jonathan Perry,West,Jeans,Clothing
+994,2026-03-23,3897.0,Completed,3,Jacqueline Goodman,East,Jeans,Clothing
+3,2025-07-26,2396.0,Completed,4,James Cannon,South,Python Book,Books
+29,2026-02-12,1198.0,Completed,2,Jennifer Oneill,Central,Python Book,Books
+30,2025-07-12,2396.0,Completed,4,John Richard,North,Python Book,Books
+31,2026-01-12,2396.0,Completed,4,David Pope,South,Python Book,Books
+36,2025-10-26,1198.0,Returned,2,James Holder,West,Python Book,Books
+37,2026-04-16,2995.0,Cancelled,5,Jason Cannon,East,Python Book,Books
+39,2025-09-03,599.0,Completed,1,Kristen Sanchez,East,Python Book,Books
+42,2025-11-10,2995.0,Returned,5,Alex Adams,East,Python Book,Books
+61,2025-11-21,599.0,Completed,1,Lynn Howard,South,Python Book,Books
+68,2025-07-09,599.0,Returned,1,Richard Scott,North,Python Book,Books
+72,2026-05-18,2396.0,Completed,4,Dr. Jack Morris MD,North,Python Book,Books
+73,2025-12-09,2995.0,Completed,5,Tina Wheeler DVM,East,Python Book,Books
+97,2026-03-12,1198.0,Completed,2,Alyssa Maxwell,Central,Python Book,Books
+122,2025-09-09,1797.0,Completed,3,Austin Ortiz,Central,Python Book,Books
+163,2026-01-23,2396.0,Completed,4,Rita Herman,North,Python Book,Books
+166,2025-07-31,599.0,Completed,1,Tabitha Riley,East,Python Book,Books
+176,2026-05-14,599.0,Completed,1,Meghan Walker,North,Python Book,Books
+177,2026-05-28,2396.0,Completed,4,Brandon Elliott,South,Python Book,Books
+187,2025-09-13,599.0,Completed,1,Shelby Garcia,Central,Python Book,Books
+189,2025-11-03,2995.0,Completed,5,Robert Garcia,Central,Python Book,Books
+202,2026-05-13,2995.0,Completed,5,Alex Adams,East,Python Book,Books
+208,2026-04-14,2995.0,Completed,5,Daniel Williams,West,Python Book,Books
+212,2025-08-19,2396.0,Completed,4,Mark Moyer,Central,Python Book,Books
+213,2026-01-20,599.0,Completed,1,Dr. Jack Morris MD,North,Python Book,Books
+214,2026-01-29,2995.0,Cancelled,5,Keith Turner,West,Python Book,Books
+230,2026-01-05,1198.0,Completed,2,Blake Cross DDS,South,Python Book,Books
+232,2026-02-21,599.0,Completed,1,James Norton,East,Python Book,Books
+239,2026-04-18,2396.0,Completed,4,Sierra Cooper,South,Python Book,Books
+256,2025-12-29,1198.0,Completed,2,Natasha Petersen,North,Python Book,Books
+257,2025-12-22,1797.0,Completed,3,Joan Rodriguez,Central,Python Book,Books
+262,2025-10-31,2995.0,Returned,5,Nathan Mccoy,West,Python Book,Books
+296,2025-12-01,2995.0,Cancelled,5,Ashley Ellis,South,Python Book,Books
+298,2025-07-09,2396.0,Cancelled,4,Karl Davis,West,Python Book,Books
+310,2025-11-30,1797.0,Completed,3,Russell Rangel,North,Python Book,Books
+314,2026-04-25,2995.0,Completed,5,Robert Garcia,Central,Python Book,Books
+317,2025-12-12,599.0,Completed,1,Eric Jones,North,Python Book,Books
+318,2026-05-09,1797.0,Completed,3,Kevin Fuller,South,Python Book,Books
+370,2025-11-22,2396.0,Returned,4,Manuel Smith,West,Python Book,Books
+404,2025-11-10,2396.0,Completed,4,Rose Parks,Central,Python Book,Books
+409,2026-05-13,599.0,Completed,1,James Cannon,South,Python Book,Books
+434,2025-12-22,599.0,Returned,1,Sean Lewis,East,Python Book,Books
+436,2025-07-21,1797.0,Completed,3,Jason Cannon,East,Python Book,Books
+449,2025-06-02,1198.0,Completed,2,Jennifer Oneill,Central,Python Book,Books
+452,2026-05-10,2396.0,Completed,4,Nicholas Long,South,Python Book,Books
+453,2026-04-15,2396.0,Completed,4,James Murphy,West,Python Book,Books
+457,2025-12-12,1797.0,Completed,3,Angel Walker,North,Python Book,Books
+463,2025-11-01,2396.0,Returned,4,Felicia Burnett,Central,Python Book,Books
+474,2025-12-06,2995.0,Cancelled,5,Edwin Perry,East,Python Book,Books
+482,2025-06-02,2396.0,Completed,4,Michael Farrell,Central,Python Book,Books
+490,2026-01-10,2396.0,Completed,4,Kendra Pugh,East,Python Book,Books
+501,2026-01-18,1797.0,Returned,3,Kristen Sanchez,East,Python Book,Books
+504,2025-08-05,599.0,Returned,1,Timothy Arnold,South,Python Book,Books
+532,2026-02-13,2995.0,Returned,5,Alicia Simpson,Central,Python Book,Books
+542,2026-02-22,1198.0,Completed,2,Daniel Garcia,North,Python Book,Books
+549,2026-05-04,1797.0,Completed,3,Scott Roberson,North,Python Book,Books
+554,2025-08-28,2995.0,Cancelled,5,Calvin Vasquez,East,Python Book,Books
+586,2026-04-30,599.0,Completed,1,Dylan Black,Central,Python Book,Books
+609,2026-01-14,599.0,Cancelled,1,Brandon Ford,South,Python Book,Books
+613,2025-09-17,2396.0,Completed,4,Jill Patrick,North,Python Book,Books
+615,2026-01-15,1198.0,Returned,2,Robert Hernandez,South,Python Book,Books
+618,2025-10-14,1198.0,Completed,2,Evelyn Diaz,West,Python Book,Books
+629,2026-03-19,1797.0,Cancelled,3,Renee Weiss,West,Python Book,Books
+652,2026-03-09,1797.0,Completed,3,Linda Fox MD,East,Python Book,Books
+679,2025-06-14,2396.0,Completed,4,Katie Garza,North,Python Book,Books
+680,2025-11-06,599.0,Completed,1,Tonya Harvey,Central,Python Book,Books
+689,2025-10-27,1797.0,Returned,3,Robert Zamora,East,Python Book,Books
+700,2026-01-13,2396.0,Cancelled,4,Amanda Gordon DDS,South,Python Book,Books
+707,2026-03-30,1198.0,Completed,2,David Diaz,North,Python Book,Books
+723,2026-01-04,1797.0,Returned,3,Ashley Nelson,North,Python Book,Books
+760,2026-03-06,2995.0,Completed,5,Donna Bender,West,Python Book,Books
+769,2026-05-28,2995.0,Cancelled,5,Vicki Young,South,Python Book,Books
+771,2025-10-02,2995.0,Completed,5,Elizabeth Tyler,Central,Python Book,Books
+778,2025-08-02,1797.0,Returned,3,Zachary Hamilton,North,Python Book,Books
+783,2026-03-28,1797.0,Cancelled,3,Kelsey Adams,East,Python Book,Books
+789,2025-06-30,599.0,Completed,1,Brett Phillips,East,Python Book,Books
+823,2025-12-27,599.0,Cancelled,1,Barbara Lopez,Central,Python Book,Books
+832,2025-07-24,1198.0,Completed,2,Shelby Mcconnell,East,Python Book,Books
+833,2025-06-15,599.0,Completed,1,Ashley Ellis,South,Python Book,Books
+835,2026-03-26,2995.0,Completed,5,Felicia Burnett,Central,Python Book,Books
+848,2025-08-23,1797.0,Completed,3,Austin Ortiz,Central,Python Book,Books
+864,2026-05-15,1797.0,Completed,3,James Cannon,South,Python Book,Books
+871,2026-01-14,599.0,Completed,1,Travis Alexander,West,Python Book,Books
+872,2026-05-15,2995.0,Completed,5,Brett Phillips,East,Python Book,Books
+890,2025-06-18,2396.0,Returned,4,Jason Martin,North,Python Book,Books
+921,2025-09-16,1198.0,Completed,2,Renee Weiss,West,Python Book,Books
+930,2025-07-02,599.0,Completed,1,Ashley Nelson,North,Python Book,Books
+944,2025-08-31,1797.0,Completed,3,Hector Hall,Central,Python Book,Books
+950,2026-04-24,599.0,Returned,1,Sierra Cooper,South,Python Book,Books
+951,2025-08-04,2396.0,Returned,4,Donna Bender,West,Python Book,Books
+952,2025-11-08,599.0,Cancelled,1,Karina Friedman,Central,Python Book,Books
+956,2025-10-20,2995.0,Completed,5,Robert Hernandez,South,Python Book,Books
+983,2025-12-14,1797.0,Returned,3,James Thomas,West,Python Book,Books
+2,2025-09-20,799.0,Cancelled,1,Anne Kim,North,Data Science Book,Books
+9,2025-12-24,799.0,Completed,1,Tina Wheeler DVM,East,Data Science Book,Books
+21,2026-05-18,799.0,Completed,1,Zachary Hamilton,North,Data Science Book,Books
+35,2026-03-26,799.0,Completed,1,Karen Reed,South,Data Science Book,Books
+56,2026-03-21,3196.0,Completed,4,Maria Maldonado,North,Data Science Book,Books
+59,2026-04-10,2397.0,Completed,3,Heather Gordon,South,Data Science Book,Books
+66,2025-06-24,3196.0,Cancelled,4,Brett Rodriguez,Central,Data Science Book,Books
+71,2025-07-21,799.0,Completed,1,Michelle Leach,East,Data Science Book,Books
+78,2025-11-10,3196.0,Returned,4,John Thomas,West,Data Science Book,Books
+92,2025-10-24,3196.0,Cancelled,4,Scott Thompson,Central,Data Science Book,Books
+98,2026-04-06,3995.0,Completed,5,Jillian Parker,North,Data Science Book,Books
+105,2025-11-30,2397.0,Returned,3,Katie Garza,North,Data Science Book,Books
+129,2026-03-06,3995.0,Returned,5,Jennifer Brown,West,Data Science Book,Books
+130,2026-05-31,799.0,Cancelled,1,Hector Hall,Central,Data Science Book,Books
+131,2025-09-13,799.0,Returned,1,Jason Martin,North,Data Science Book,Books
+140,2025-05-31,1598.0,Returned,2,Christopher Harvey,East,Data Science Book,Books
+141,2026-05-06,2397.0,Completed,3,Amber Rice,South,Data Science Book,Books
+157,2025-12-14,1598.0,Completed,2,Sean Morgan,East,Data Science Book,Books
+193,2026-04-15,3196.0,Completed,4,Meghan Walker,North,Data Science Book,Books
+197,2026-05-29,2397.0,Completed,3,William Munoz,West,Data Science Book,Books
+226,2025-07-10,3995.0,Returned,5,James Rodgers,East,Data Science Book,Books
+228,2026-02-10,3196.0,Cancelled,4,Kyle Morris,South,Data Science Book,Books
+242,2026-04-28,3995.0,Completed,5,Tammy House,North,Data Science Book,Books
+263,2026-03-21,799.0,Completed,1,Sierra Cooper,South,Data Science Book,Books
+270,2025-09-14,3995.0,Returned,5,Natalie Kennedy,South,Data Science Book,Books
+273,2025-09-17,1598.0,Returned,2,Anne Kim,North,Data Science Book,Books
+275,2025-12-19,3995.0,Completed,5,Stephanie Boyle,East,Data Science Book,Books
+286,2025-07-31,799.0,Completed,1,Tiffany Jones,South,Data Science Book,Books
+289,2026-05-17,3995.0,Cancelled,5,Dana Berg,North,Data Science Book,Books
+297,2025-06-14,3196.0,Cancelled,4,David Yoder,Central,Data Science Book,Books
+306,2025-06-22,1598.0,Cancelled,2,Timothy Martin,West,Data Science Book,Books
+324,2025-08-11,3995.0,Cancelled,5,Shelby Mcconnell,East,Data Science Book,Books
+338,2025-07-19,799.0,Returned,1,Daniel Garcia,North,Data Science Book,Books
+344,2026-05-26,799.0,Returned,1,Patrick Stewart,Central,Data Science Book,Books
+347,2025-09-25,1598.0,Completed,2,Lindsay Flores,East,Data Science Book,Books
+350,2025-12-23,2397.0,Completed,3,Jordan Wilson,Central,Data Science Book,Books
+356,2025-06-16,1598.0,Returned,2,Edwin Perry,East,Data Science Book,Books
+371,2025-10-21,3995.0,Completed,5,Nicholas Long,South,Data Science Book,Books
+372,2025-10-02,799.0,Completed,1,Blake Cross DDS,South,Data Science Book,Books
+378,2025-12-31,1598.0,Cancelled,2,Tracey Brown,West,Data Science Book,Books
+380,2025-07-27,2397.0,Completed,3,Anthony Rodriguez,South,Data Science Book,Books
+381,2025-08-02,3196.0,Completed,4,Amber Rice,South,Data Science Book,Books
+403,2026-03-10,1598.0,Completed,2,Ernest Blevins,Central,Data Science Book,Books
+416,2025-12-30,799.0,Cancelled,1,Linda Fox MD,East,Data Science Book,Books
+422,2025-08-21,1598.0,Completed,2,Maria Maldonado,North,Data Science Book,Books
+427,2026-03-23,2397.0,Cancelled,3,Jennifer Brown,West,Data Science Book,Books
+431,2025-11-21,3196.0,Returned,4,Kendra Pugh,East,Data Science Book,Books
+437,2025-11-19,2397.0,Completed,3,John Miles,South,Data Science Book,Books
+440,2025-08-31,3995.0,Returned,5,Jennifer Brown,West,Data Science Book,Books
+456,2025-07-03,799.0,Cancelled,1,Michael Ruiz,South,Data Science Book,Books
+487,2026-02-04,2397.0,Returned,3,Daniel Williams,West,Data Science Book,Books
+488,2025-12-24,3995.0,Cancelled,5,Karen Reed,South,Data Science Book,Books
+489,2025-11-26,1598.0,Returned,2,Jessica Miranda,North,Data Science Book,Books
+493,2025-07-16,3995.0,Completed,5,Brett Phillips,East,Data Science Book,Books
+508,2026-01-22,1598.0,Completed,2,Diane Collins,Central,Data Science Book,Books
+511,2025-11-16,3196.0,Cancelled,4,Luis Lopez,East,Data Science Book,Books
+513,2026-05-27,3995.0,Completed,5,David Diaz,North,Data Science Book,Books
+515,2025-08-15,3995.0,Cancelled,5,Heather Chavez,Central,Data Science Book,Books
+525,2025-12-31,3196.0,Completed,4,Melissa Garrison,West,Data Science Book,Books
+529,2025-06-24,3196.0,Cancelled,4,Daniel Garcia,North,Data Science Book,Books
+530,2025-07-10,1598.0,Returned,2,Tracey Brown,West,Data Science Book,Books
+531,2025-08-16,3995.0,Completed,5,Vicki Young,South,Data Science Book,Books
+536,2026-03-18,3995.0,Completed,5,Megan Boyd,West,Data Science Book,Books
+555,2025-11-07,2397.0,Returned,3,Jessica Miranda,North,Data Science Book,Books
+560,2026-05-02,2397.0,Cancelled,3,Danielle Rivera,South,Data Science Book,Books
+568,2026-04-28,1598.0,Completed,2,Lauren Jones,South,Data Science Book,Books
+593,2026-01-26,799.0,Completed,1,John Thomas,West,Data Science Book,Books
+598,2025-10-19,1598.0,Completed,2,Heather Gordon,South,Data Science Book,Books
+607,2025-09-15,1598.0,Completed,2,Russell Rangel,North,Data Science Book,Books
+612,2026-01-07,3196.0,Returned,4,Linda Fox MD,East,Data Science Book,Books
+624,2025-08-21,2397.0,Completed,3,Andrew Johnson,Central,Data Science Book,Books
+631,2025-10-29,1598.0,Completed,2,Tonya Harvey,Central,Data Science Book,Books
+639,2025-12-12,1598.0,Completed,2,Jeffrey Wood,North,Data Science Book,Books
+668,2025-07-18,799.0,Completed,1,Sherry Miller,South,Data Science Book,Books
+671,2026-03-05,799.0,Completed,1,Nicholas Long,South,Data Science Book,Books
+678,2025-09-20,799.0,Completed,1,Amanda Gordon DDS,South,Data Science Book,Books
+692,2025-12-21,2397.0,Completed,3,Alyssa Maxwell,Central,Data Science Book,Books
+698,2026-05-15,3995.0,Completed,5,Brandon Ford,South,Data Science Book,Books
+699,2025-09-22,1598.0,Returned,2,Megan Boyd,West,Data Science Book,Books
+701,2026-03-23,3196.0,Completed,4,Evelyn Diaz,West,Data Science Book,Books
+702,2026-04-22,799.0,Cancelled,1,Debra Cooke,South,Data Science Book,Books
+766,2025-11-26,3995.0,Returned,5,Patrick Stewart,Central,Data Science Book,Books
+770,2026-04-08,2397.0,Completed,3,Jeffrey Wood,North,Data Science Book,Books
+774,2025-08-15,1598.0,Returned,2,Valerie Parker,West,Data Science Book,Books
+779,2025-07-05,3995.0,Completed,5,David Barnes,West,Data Science Book,Books
+798,2026-04-04,2397.0,Completed,3,Kimberly Pena,East,Data Science Book,Books
+831,2025-09-30,3995.0,Cancelled,5,Jordan Guerra,Central,Data Science Book,Books
+855,2025-06-24,799.0,Completed,1,Angel Walker,North,Data Science Book,Books
+860,2026-05-04,3196.0,Completed,4,Sharon Stark,West,Data Science Book,Books
+865,2025-11-12,2397.0,Returned,3,Debra Cooke,South,Data Science Book,Books
+873,2025-08-14,1598.0,Completed,2,Connie Johnson,North,Data Science Book,Books
+896,2026-01-04,3196.0,Completed,4,Natasha Petersen,North,Data Science Book,Books
+903,2026-02-04,1598.0,Completed,2,Eric Montoya,South,Data Science Book,Books
+915,2026-02-22,3196.0,Cancelled,4,Jeremy Thomas,North,Data Science Book,Books
+916,2025-09-23,2397.0,Completed,3,Ernest Blevins,Central,Data Science Book,Books
+918,2025-11-06,1598.0,Cancelled,2,James Jackson,North,Data Science Book,Books
+924,2025-07-26,3995.0,Completed,5,Shelby Garcia,Central,Data Science Book,Books
+926,2026-01-14,799.0,Completed,1,Caitlin Holland,North,Data Science Book,Books
+927,2025-07-08,1598.0,Completed,2,Jessica Carpenter,East,Data Science Book,Books
+928,2025-10-27,3196.0,Completed,4,Pamela Garcia,South,Data Science Book,Books
+936,2026-05-22,2397.0,Completed,3,Matthew Simpson,South,Data Science Book,Books
+937,2026-05-08,1598.0,Returned,2,Jeremy Thomas,North,Data Science Book,Books
+942,2026-02-15,1598.0,Completed,2,Ernest Blevins,Central,Data Science Book,Books
+982,2025-07-18,799.0,Completed,1,Robert Zamora,East,Data Science Book,Books
+7,2026-05-21,3596.0,Returned,4,Aaron Jackson,South,Desk Lamp,Home
+11,2026-03-25,1798.0,Completed,2,David Diaz,North,Desk Lamp,Home
+17,2026-04-04,2697.0,Returned,3,Darrell Jones,North,Desk Lamp,Home
+18,2025-07-23,4495.0,Returned,5,Brandon Elliott,South,Desk Lamp,Home
+55,2026-03-27,899.0,Completed,1,John Ramirez,Central,Desk Lamp,Home
+70,2025-10-02,899.0,Completed,1,David Davis,South,Desk Lamp,Home
+74,2025-07-20,3596.0,Completed,4,Jordan Wilson,Central,Desk Lamp,Home
+77,2025-07-10,4495.0,Cancelled,5,Andrew Johnson,Central,Desk Lamp,Home
+85,2025-09-19,4495.0,Completed,5,Natalie Kennedy,South,Desk Lamp,Home
+86,2026-04-20,3596.0,Returned,4,Daniel Williams,West,Desk Lamp,Home
+88,2025-06-14,1798.0,Completed,2,Nicole Becker,North,Desk Lamp,Home
+101,2025-11-20,2697.0,Cancelled,3,Matthew Williams MD,Central,Desk Lamp,Home
+102,2025-09-18,899.0,Completed,1,Austin Ortiz,Central,Desk Lamp,Home
+103,2025-06-12,4495.0,Completed,5,Laurie Matthews,West,Desk Lamp,Home
+109,2025-12-24,1798.0,Returned,2,Jennifer Proctor,East,Desk Lamp,Home
+112,2025-10-10,1798.0,Returned,2,Barbara Lopez,Central,Desk Lamp,Home
+115,2025-10-10,2697.0,Returned,3,Jennifer Proctor,East,Desk Lamp,Home
+139,2025-10-10,2697.0,Completed,3,David Pope,South,Desk Lamp,Home
+144,2025-10-04,3596.0,Cancelled,4,John Richard,North,Desk Lamp,Home
+147,2025-12-24,1798.0,Completed,2,Megan Simmons,North,Desk Lamp,Home
+164,2026-05-04,3596.0,Completed,4,Felicia Burnett,Central,Desk Lamp,Home
+170,2026-01-06,2697.0,Cancelled,3,Tiffany Jones,South,Desk Lamp,Home
+175,2025-09-25,3596.0,Cancelled,4,Darrell Jones,North,Desk Lamp,Home
+184,2026-05-04,2697.0,Cancelled,3,Erin Williams,South,Desk Lamp,Home
+192,2025-11-04,3596.0,Completed,4,Megan Le,East,Desk Lamp,Home
+198,2025-06-09,4495.0,Completed,5,Donna Bender,West,Desk Lamp,Home
+234,2025-08-15,1798.0,Completed,2,Manuel Smith,West,Desk Lamp,Home
+235,2026-04-14,4495.0,Completed,5,Karl Davis,West,Desk Lamp,Home
+243,2026-03-02,2697.0,Returned,3,Sierra Cooper,South,Desk Lamp,Home
+247,2025-09-30,2697.0,Completed,3,Matthew Simpson,South,Desk Lamp,Home
+254,2026-01-11,1798.0,Completed,2,Jared Higgins,North,Desk Lamp,Home
+259,2025-06-09,4495.0,Completed,5,Alicia Simpson,Central,Desk Lamp,Home
+260,2026-02-21,899.0,Completed,1,Steven Nash,South,Desk Lamp,Home
+276,2025-08-11,2697.0,Completed,3,Julia Richards,South,Desk Lamp,Home
+293,2025-11-27,899.0,Returned,1,Amber Morris,Central,Desk Lamp,Home
+299,2025-11-30,899.0,Completed,1,Shelby Garcia,Central,Desk Lamp,Home
+302,2026-04-21,3596.0,Completed,4,Natalie Kennedy,South,Desk Lamp,Home
+303,2025-11-11,2697.0,Completed,3,Jennifer Oneill,Central,Desk Lamp,Home
+309,2026-02-11,899.0,Completed,1,Michael Ruiz,South,Desk Lamp,Home
+320,2026-02-21,899.0,Completed,1,Eric Jones,North,Desk Lamp,Home
+322,2026-04-03,3596.0,Returned,4,Connie Johnson,North,Desk Lamp,Home
+332,2025-06-23,4495.0,Completed,5,Megan Simmons,North,Desk Lamp,Home
+336,2026-04-13,1798.0,Completed,2,Zachary Hamilton,North,Desk Lamp,Home
+376,2026-01-15,1798.0,Cancelled,2,Lindsay Flores,East,Desk Lamp,Home
+379,2025-08-11,4495.0,Completed,5,Steven Nash,South,Desk Lamp,Home
+388,2025-05-31,2697.0,Completed,3,Elizabeth Holmes,North,Desk Lamp,Home
+408,2025-11-09,899.0,Completed,1,Karl Davis,West,Desk Lamp,Home
+410,2025-07-10,4495.0,Returned,5,John Richard,North,Desk Lamp,Home
+415,2026-03-10,1798.0,Completed,2,Elizabeth Tyler,Central,Desk Lamp,Home
+418,2025-10-25,3596.0,Completed,4,Matthew Simpson,South,Desk Lamp,Home
+419,2025-12-26,2697.0,Completed,3,Toni Lopez,North,Desk Lamp,Home
+435,2025-09-24,4495.0,Completed,5,John Miles,South,Desk Lamp,Home
+445,2026-02-13,4495.0,Completed,5,Jacqueline Goodman,East,Desk Lamp,Home
+464,2025-12-22,3596.0,Cancelled,4,Linda Fox MD,East,Desk Lamp,Home
+483,2025-06-14,2697.0,Returned,3,Stephanie Boyle,East,Desk Lamp,Home
+507,2025-12-18,2697.0,Completed,3,Timothy Martin,West,Desk Lamp,Home
+514,2025-08-11,4495.0,Completed,5,Julie Myers,Central,Desk Lamp,Home
+538,2026-03-20,2697.0,Completed,3,Kyle Morris,South,Desk Lamp,Home
+562,2025-06-21,3596.0,Cancelled,4,Sierra Cooper,South,Desk Lamp,Home
+570,2026-02-14,4495.0,Completed,5,Brett Phillips,East,Desk Lamp,Home
+574,2025-11-13,4495.0,Returned,5,Manuel Smith,West,Desk Lamp,Home
+591,2026-05-20,3596.0,Returned,4,Manuel Smith,West,Desk Lamp,Home
+594,2025-10-05,4495.0,Completed,5,David Crawford,West,Desk Lamp,Home
+597,2026-04-28,1798.0,Completed,2,Vicki Young,South,Desk Lamp,Home
+621,2026-02-17,4495.0,Cancelled,5,Robert Zamora,East,Desk Lamp,Home
+632,2025-06-10,899.0,Cancelled,1,Jennifer Oneill,Central,Desk Lamp,Home
+636,2026-02-14,4495.0,Completed,5,Sean Morgan,East,Desk Lamp,Home
+656,2025-08-03,3596.0,Cancelled,4,Tina Wheeler DVM,East,Desk Lamp,Home
+664,2026-03-08,899.0,Completed,1,Caitlin Holland,North,Desk Lamp,Home
+673,2025-06-24,3596.0,Completed,4,Timothy Arnold,South,Desk Lamp,Home
+677,2026-04-06,1798.0,Returned,2,Todd Cannon,East,Desk Lamp,Home
+685,2025-11-18,899.0,Completed,1,Jared Higgins,North,Desk Lamp,Home
+686,2026-01-21,899.0,Cancelled,1,Sharon Stark,West,Desk Lamp,Home
+688,2026-02-09,1798.0,Completed,2,Stephanie Boyle,East,Desk Lamp,Home
+691,2026-05-07,2697.0,Returned,3,Eric Smith,East,Desk Lamp,Home
+696,2025-09-12,2697.0,Returned,3,Jessica Park,North,Desk Lamp,Home
+697,2026-04-30,4495.0,Completed,5,Jillian Parker,North,Desk Lamp,Home
+710,2025-07-12,4495.0,Cancelled,5,Megan Le,East,Desk Lamp,Home
+711,2025-09-16,4495.0,Completed,5,Eddie Jones,Central,Desk Lamp,Home
+715,2025-11-14,2697.0,Returned,3,Jason Martin,North,Desk Lamp,Home
+719,2026-02-24,3596.0,Cancelled,4,Manuel Smith,West,Desk Lamp,Home
+731,2026-05-16,1798.0,Completed,2,Christopher Little,North,Desk Lamp,Home
+732,2026-03-12,3596.0,Completed,4,Sierra Cooper,South,Desk Lamp,Home
+734,2026-04-15,3596.0,Completed,4,Heather Chavez,Central,Desk Lamp,Home
+740,2026-04-02,4495.0,Returned,5,Scott Thompson,Central,Desk Lamp,Home
+746,2025-07-10,3596.0,Cancelled,4,Jamie Peterson,Central,Desk Lamp,Home
+762,2025-10-19,899.0,Completed,1,Connie Johnson,North,Desk Lamp,Home
+772,2025-09-19,899.0,Completed,1,Kristen Sanchez,East,Desk Lamp,Home
+776,2025-10-30,3596.0,Returned,4,Edwin Perry,East,Desk Lamp,Home
+791,2025-09-09,2697.0,Completed,3,Rita Herman,North,Desk Lamp,Home
+797,2025-06-06,899.0,Completed,1,Sean Morgan,East,Desk Lamp,Home
+799,2025-11-05,1798.0,Completed,2,David Diaz,North,Desk Lamp,Home
+805,2026-03-27,2697.0,Returned,3,Brett Rodriguez,Central,Desk Lamp,Home
+811,2026-02-22,2697.0,Completed,3,Zachary Hamilton,North,Desk Lamp,Home
+815,2025-10-13,4495.0,Returned,5,Karen Reed,South,Desk Lamp,Home
+821,2026-04-04,899.0,Cancelled,1,Erin Williams,South,Desk Lamp,Home
+826,2025-09-19,1798.0,Completed,2,Emily Nunez,West,Desk Lamp,Home
+834,2025-08-10,2697.0,Cancelled,3,Jillian Parker,North,Desk Lamp,Home
+843,2025-12-06,1798.0,Completed,2,Luis Lopez,East,Desk Lamp,Home
+844,2026-01-26,2697.0,Completed,3,Jessica Saunders,East,Desk Lamp,Home
+854,2026-03-01,899.0,Completed,1,Katie Garza,North,Desk Lamp,Home
+856,2025-12-01,2697.0,Completed,3,Darrell Jones,North,Desk Lamp,Home
+862,2025-09-11,899.0,Cancelled,1,Sierra Cooper,South,Desk Lamp,Home
+869,2025-10-17,899.0,Cancelled,1,Jennifer Oneill,Central,Desk Lamp,Home
+880,2025-11-20,2697.0,Completed,3,Jason Lee,East,Desk Lamp,Home
+885,2026-01-14,3596.0,Returned,4,Elizabeth Tyler,Central,Desk Lamp,Home
+886,2025-09-19,3596.0,Completed,4,Patricia House,Central,Desk Lamp,Home
+892,2026-04-12,1798.0,Returned,2,Joseph Munoz,North,Desk Lamp,Home
+894,2026-03-20,2697.0,Returned,3,Anthony Rodriguez,South,Desk Lamp,Home
+931,2025-07-29,3596.0,Returned,4,Jeffrey Jones,North,Desk Lamp,Home
+932,2025-07-08,3596.0,Returned,4,James Norton,East,Desk Lamp,Home
+941,2025-08-23,1798.0,Completed,2,Barbara Perez,East,Desk Lamp,Home
+958,2026-04-20,4495.0,Completed,5,Angel Walker,North,Desk Lamp,Home
+969,2025-06-14,4495.0,Completed,5,Diane Collins,Central,Desk Lamp,Home
+976,2025-06-29,2697.0,Returned,3,Jessica Carpenter,East,Desk Lamp,Home
+980,2025-11-08,899.0,Returned,1,Joseph Williams,South,Desk Lamp,Home
+986,2025-12-28,4495.0,Completed,5,Brett Rodriguez,Central,Desk Lamp,Home
+15,2026-01-15,18000.0,Completed,4,Kathryn Smith,Central,Chair,Home
+22,2025-06-14,22500.0,Cancelled,5,Megan Le,East,Chair,Home
+46,2025-08-29,22500.0,Returned,5,Joseph Ramsey,South,Chair,Home
+58,2025-07-15,9000.0,Completed,2,Rose Parks,Central,Chair,Home
+84,2025-07-04,22500.0,Completed,5,Evelyn Diaz,West,Chair,Home
+91,2025-10-25,22500.0,Cancelled,5,Kristen Sanchez,East,Chair,Home
+107,2026-04-04,9000.0,Completed,2,Megan Simmons,North,Chair,Home
+108,2026-01-06,4500.0,Returned,1,Noah Hammond,Central,Chair,Home
+133,2026-03-22,9000.0,Returned,2,Toni Lopez,North,Chair,Home
+135,2025-12-11,18000.0,Returned,4,David Crawford,West,Chair,Home
+138,2026-04-02,22500.0,Cancelled,5,Evelyn Diaz,West,Chair,Home
+151,2026-03-03,13500.0,Completed,3,Erin Williams,South,Chair,Home
+162,2026-05-25,13500.0,Completed,3,Megan Boyd,West,Chair,Home
+169,2026-01-14,18000.0,Completed,4,Kyle Morris,South,Chair,Home
+185,2026-05-18,18000.0,Completed,4,Angel Walker,North,Chair,Home
+191,2026-05-07,13500.0,Completed,3,James Jackson,North,Chair,Home
+195,2025-09-09,13500.0,Returned,3,Sharon Stark,West,Chair,Home
+201,2025-06-27,18000.0,Completed,4,Michelle Leach,East,Chair,Home
+203,2026-04-06,18000.0,Completed,4,Brandon Elliott,South,Chair,Home
+209,2026-04-27,18000.0,Completed,4,Matthew Williams MD,Central,Chair,Home
+215,2026-01-25,9000.0,Returned,2,Eric Jones,North,Chair,Home
+216,2025-06-11,13500.0,Completed,3,David Crawford,West,Chair,Home
+220,2026-04-24,18000.0,Returned,4,Amanda Gordon DDS,South,Chair,Home
+223,2025-12-05,4500.0,Cancelled,1,Ernest Blevins,Central,Chair,Home
+252,2025-08-14,4500.0,Cancelled,1,Lindsay Flores,East,Chair,Home
+266,2026-03-05,13500.0,Returned,3,Toni Lopez,North,Chair,Home
+268,2025-10-04,4500.0,Completed,1,James Thomas,West,Chair,Home
+277,2026-02-16,4500.0,Completed,1,Kendra Pugh,East,Chair,Home
+290,2026-01-17,22500.0,Completed,5,Jessica Miranda,North,Chair,Home
+294,2026-02-03,4500.0,Completed,1,Luis Lopez,East,Chair,Home
+312,2025-07-22,9000.0,Completed,2,Eric Jones,North,Chair,Home
+327,2025-10-07,18000.0,Returned,4,Kevin Fuller,South,Chair,Home
+328,2026-02-02,18000.0,Completed,4,Barbara Perez,East,Chair,Home
+357,2025-10-23,18000.0,Completed,4,Mark Moyer,Central,Chair,Home
+368,2025-06-15,18000.0,Cancelled,4,Pamela Garcia,South,Chair,Home
+392,2026-01-29,13500.0,Returned,3,Melissa Garrison,West,Chair,Home
+395,2025-06-21,13500.0,Cancelled,3,Rita Herman,North,Chair,Home
+399,2025-09-22,13500.0,Completed,3,Megan Simmons,North,Chair,Home
+405,2026-04-01,18000.0,Cancelled,4,Tonya Harvey,Central,Chair,Home
+424,2025-10-29,18000.0,Completed,4,Nicole Becker,North,Chair,Home
+432,2025-12-15,18000.0,Completed,4,Sherry Miller,South,Chair,Home
+433,2025-08-28,18000.0,Completed,4,Samantha Wood DVM,West,Chair,Home
+439,2025-09-29,13500.0,Returned,3,Patrick Stewart,Central,Chair,Home
+447,2025-12-17,4500.0,Cancelled,1,Manuel Smith,West,Chair,Home
+455,2025-12-02,4500.0,Completed,1,Jonathan Perry,West,Chair,Home
+460,2025-09-24,4500.0,Completed,1,James Cannon,South,Chair,Home
+466,2025-10-13,22500.0,Completed,5,Stephen Johnson,North,Chair,Home
+485,2025-12-13,18000.0,Completed,4,Matthew Williams MD,Central,Chair,Home
+495,2026-02-17,13500.0,Returned,3,Austin Ortiz,Central,Chair,Home
+505,2025-10-02,22500.0,Completed,5,Dr. Jack Morris MD,North,Chair,Home
+516,2025-11-08,22500.0,Completed,5,Vicki Young,South,Chair,Home
+540,2026-05-09,13500.0,Returned,3,Jessica Carpenter,East,Chair,Home
+546,2025-06-04,4500.0,Completed,1,Daniel Williams,West,Chair,Home
+548,2026-02-07,18000.0,Completed,4,John Thomas,West,Chair,Home
+559,2025-06-02,13500.0,Completed,3,David Aguirre,West,Chair,Home
+566,2026-04-04,13500.0,Completed,3,James Cannon,South,Chair,Home
+583,2025-10-12,9000.0,Cancelled,2,Stephanie James,South,Chair,Home
+584,2025-12-18,22500.0,Completed,5,Matthew Williams MD,Central,Chair,Home
+585,2026-04-23,13500.0,Completed,3,Daniel Garcia,North,Chair,Home
+589,2025-09-13,4500.0,Completed,1,Mark Moyer,Central,Chair,Home
+596,2025-10-02,22500.0,Returned,5,Brandon Ford,South,Chair,Home
+628,2026-04-14,22500.0,Completed,5,Kyle Morris,South,Chair,Home
+630,2026-03-01,4500.0,Returned,1,Jordan Guerra,Central,Chair,Home
+638,2026-03-31,18000.0,Returned,4,Robert Garcia,Central,Chair,Home
+646,2026-02-11,4500.0,Completed,1,Joan Rodriguez,Central,Chair,Home
+658,2026-01-06,18000.0,Completed,4,Barbara Lopez,Central,Chair,Home
+672,2025-07-11,9000.0,Completed,2,Stephen Johnson,North,Chair,Home
+693,2025-08-27,22500.0,Cancelled,5,Shelby Mcconnell,East,Chair,Home
+694,2025-08-17,4500.0,Completed,1,Jason Lee,East,Chair,Home
+709,2026-02-28,22500.0,Returned,5,Jeremy Thomas,North,Chair,Home
+721,2025-11-28,4500.0,Completed,1,Joshua Simpson,North,Chair,Home
+738,2026-05-03,4500.0,Completed,1,Jason Lee,East,Chair,Home
+739,2026-03-12,22500.0,Completed,5,David Pope,South,Chair,Home
+748,2025-07-02,22500.0,Completed,5,Samantha Wood DVM,West,Chair,Home
+754,2025-09-09,18000.0,Returned,4,Stephanie Boyle,East,Chair,Home
+758,2026-02-10,22500.0,Returned,5,Jeffrey Wood,North,Chair,Home
+786,2025-08-14,4500.0,Completed,1,Edwin Perry,East,Chair,Home
+787,2026-02-25,18000.0,Completed,4,Brett Phillips,East,Chair,Home
+793,2025-10-18,4500.0,Completed,1,Amber Rice,South,Chair,Home
+803,2026-01-19,9000.0,Completed,2,Chelsea Jones,North,Chair,Home
+812,2026-04-29,18000.0,Completed,4,John Richard,North,Chair,Home
+813,2025-09-14,22500.0,Completed,5,John Richard,North,Chair,Home
+836,2026-01-29,22500.0,Completed,5,Jordan Guerra,Central,Chair,Home
+837,2025-12-19,22500.0,Completed,5,Stephanie James,South,Chair,Home
+841,2026-01-29,13500.0,Returned,3,Elizabeth Holmes,North,Chair,Home
+884,2026-05-05,4500.0,Completed,1,Jennifer Brown,West,Chair,Home
+888,2026-05-22,9000.0,Completed,2,Joseph Munoz,North,Chair,Home
+891,2025-10-16,4500.0,Completed,1,David Yoder,Central,Chair,Home
+895,2026-03-31,13500.0,Cancelled,3,Jason Cannon,East,Chair,Home
+910,2025-07-10,4500.0,Completed,1,Linda Fox MD,East,Chair,Home
+946,2025-06-07,9000.0,Completed,2,David Yoder,Central,Chair,Home
+955,2026-04-15,18000.0,Completed,4,James Rodgers,East,Chair,Home
+961,2026-03-26,13500.0,Completed,3,James Cannon,South,Chair,Home
+964,2025-08-19,9000.0,Completed,2,Donna Francis MD,East,Chair,Home
+977,2026-03-10,22500.0,Cancelled,5,John Thomas,West,Chair,Home
+985,2026-04-08,13500.0,Completed,3,Brandon Ford,South,Chair,Home
+987,2025-09-16,9000.0,Returned,2,Richard Scott,North,Chair,Home
+988,2025-07-16,22500.0,Completed,5,Joseph Ramsey,South,Chair,Home
+38,2026-01-30,3600.0,Completed,3,Calvin Vasquez,East,Cricket Bat,Sports
+40,2025-07-13,2400.0,Completed,2,Sherry Miller,South,Cricket Bat,Sports
+53,2026-03-16,4800.0,Cancelled,4,Nicole Becker,North,Cricket Bat,Sports
+62,2025-09-07,4800.0,Cancelled,4,Ashley Nelson,North,Cricket Bat,Sports
+69,2025-10-13,6000.0,Completed,5,Darrell Jones,North,Cricket Bat,Sports
+89,2025-06-02,4800.0,Completed,4,Emily Nunez,West,Cricket Bat,Sports
+93,2026-03-29,4800.0,Cancelled,4,Shelby Mcconnell,East,Cricket Bat,Sports
+106,2025-12-24,6000.0,Cancelled,5,Laurie Matthews,West,Cricket Bat,Sports
+117,2026-03-23,1200.0,Completed,1,Zachary Hamilton,North,Cricket Bat,Sports
+134,2025-10-16,3600.0,Cancelled,3,John Ramirez,Central,Cricket Bat,Sports
+143,2026-04-05,2400.0,Completed,2,Calvin Vasquez,East,Cricket Bat,Sports
+149,2026-05-30,3600.0,Returned,3,Timothy Arnold,South,Cricket Bat,Sports
+150,2026-02-09,3600.0,Completed,3,Sherry Miller,South,Cricket Bat,Sports
+158,2026-05-24,2400.0,Completed,2,Danielle Rivera,South,Cricket Bat,Sports
+167,2025-11-17,4800.0,Cancelled,4,Donna Francis MD,East,Cricket Bat,Sports
+174,2025-11-21,1200.0,Completed,1,Jonathan Perry,West,Cricket Bat,Sports
+196,2025-10-29,1200.0,Returned,1,Tonya Harvey,Central,Cricket Bat,Sports
+199,2025-08-26,4800.0,Returned,4,Eric Jones,North,Cricket Bat,Sports
+205,2025-07-27,1200.0,Cancelled,1,Lindsay Flores,East,Cricket Bat,Sports
+210,2025-10-22,2400.0,Returned,2,Natalie Kennedy,South,Cricket Bat,Sports
+217,2026-01-27,4800.0,Returned,4,Timothy Arnold,South,Cricket Bat,Sports
+222,2026-01-12,6000.0,Completed,5,Ashley Ellis,South,Cricket Bat,Sports
+241,2026-01-06,2400.0,Completed,2,Alicia Simpson,Central,Cricket Bat,Sports
+255,2025-10-27,3600.0,Cancelled,3,Karen Reed,South,Cricket Bat,Sports
+269,2025-05-31,2400.0,Returned,2,James Cannon,South,Cricket Bat,Sports
+300,2025-11-13,2400.0,Returned,2,John Thomas,West,Cricket Bat,Sports
+311,2026-03-19,2400.0,Completed,2,Lisa Jenkins,South,Cricket Bat,Sports
+313,2026-05-16,3600.0,Completed,3,Ashley Nelson,North,Cricket Bat,Sports
+315,2025-12-16,6000.0,Cancelled,5,Richard Russell,South,Cricket Bat,Sports
+316,2026-04-30,1200.0,Cancelled,1,Nathan Mccoy,West,Cricket Bat,Sports
+329,2026-02-28,1200.0,Completed,1,Connie Johnson,North,Cricket Bat,Sports
+331,2026-05-30,3600.0,Completed,3,David Barnes,West,Cricket Bat,Sports
+337,2025-12-26,2400.0,Cancelled,2,Kyle Morris,South,Cricket Bat,Sports
+346,2026-02-15,1200.0,Returned,1,Amber Morris,Central,Cricket Bat,Sports
+362,2026-04-08,4800.0,Returned,4,Scott Thompson,Central,Cricket Bat,Sports
+363,2025-06-18,1200.0,Returned,1,Joseph Gonzalez,South,Cricket Bat,Sports
+365,2025-08-22,2400.0,Completed,2,Randy Jones,West,Cricket Bat,Sports
+373,2026-05-19,4800.0,Completed,4,Timothy Martin,West,Cricket Bat,Sports
+384,2025-09-04,1200.0,Completed,1,Joseph Ramsey,South,Cricket Bat,Sports
+390,2026-01-25,2400.0,Completed,2,Christopher Little,North,Cricket Bat,Sports
+393,2025-11-06,4800.0,Completed,4,Natasha Petersen,North,Cricket Bat,Sports
+396,2025-08-31,1200.0,Completed,1,Kimberly Pena,East,Cricket Bat,Sports
+417,2026-05-15,6000.0,Cancelled,5,Jason Cannon,East,Cricket Bat,Sports
+423,2026-04-27,3600.0,Completed,3,Aaron Jackson,South,Cricket Bat,Sports
+428,2025-08-22,4800.0,Completed,4,Dylan Black,Central,Cricket Bat,Sports
+442,2026-02-27,2400.0,Completed,2,David Davis,South,Cricket Bat,Sports
+448,2025-09-13,3600.0,Returned,3,David Diaz,North,Cricket Bat,Sports
+451,2026-01-14,1200.0,Completed,1,Eric Montoya,South,Cricket Bat,Sports
+467,2025-11-22,6000.0,Completed,5,Ashley Ellis,South,Cricket Bat,Sports
+473,2026-03-30,3600.0,Completed,3,Toni Lopez,North,Cricket Bat,Sports
+475,2026-03-24,2400.0,Cancelled,2,Steven Nash,South,Cricket Bat,Sports
+503,2026-04-25,2400.0,Completed,2,Benjamin Allison,Central,Cricket Bat,Sports
+509,2025-11-15,4800.0,Cancelled,4,Shelby Garcia,Central,Cricket Bat,Sports
+522,2026-04-06,6000.0,Returned,5,Jeffrey Wood,North,Cricket Bat,Sports
+544,2025-10-28,2400.0,Completed,2,Jeffrey Jones,North,Cricket Bat,Sports
+547,2025-06-21,2400.0,Returned,2,Katie Garza,North,Cricket Bat,Sports
+551,2026-02-15,1200.0,Completed,1,Christopher Little,North,Cricket Bat,Sports
+556,2025-11-29,6000.0,Returned,5,Bryan Mcbride,Central,Cricket Bat,Sports
+557,2025-07-05,4800.0,Completed,4,Kristen Sanchez,East,Cricket Bat,Sports
+575,2025-08-29,2400.0,Completed,2,Scott Roberson,North,Cricket Bat,Sports
+577,2026-04-20,3600.0,Completed,3,Dana Berg,North,Cricket Bat,Sports
+604,2026-03-19,2400.0,Completed,2,Christopher Little,North,Cricket Bat,Sports
+605,2026-05-28,3600.0,Completed,3,David Diaz,North,Cricket Bat,Sports
+608,2025-09-03,2400.0,Returned,2,Caitlin Holland,North,Cricket Bat,Sports
+614,2025-07-15,4800.0,Completed,4,Scott Roberson,North,Cricket Bat,Sports
+616,2025-09-20,4800.0,Returned,4,Stephanie James,South,Cricket Bat,Sports
+617,2026-04-07,2400.0,Returned,2,Diane Collins,Central,Cricket Bat,Sports
+620,2026-03-05,2400.0,Completed,2,Steven Nash,South,Cricket Bat,Sports
+623,2025-09-01,2400.0,Returned,2,Keith Turner,West,Cricket Bat,Sports
+627,2025-11-06,3600.0,Completed,3,John Richard,North,Cricket Bat,Sports
+637,2026-04-19,3600.0,Completed,3,Jordan Guerra,Central,Cricket Bat,Sports
+640,2025-08-12,4800.0,Completed,4,Shelby Mcconnell,East,Cricket Bat,Sports
+647,2026-03-28,4800.0,Completed,4,Vicki Young,South,Cricket Bat,Sports
+648,2025-11-23,3600.0,Cancelled,3,Anthony Rodriguez,South,Cricket Bat,Sports
+666,2025-10-19,3600.0,Returned,3,Eric Montoya,South,Cricket Bat,Sports
+682,2025-12-23,6000.0,Returned,5,Diane Collins,Central,Cricket Bat,Sports
+704,2025-08-19,1200.0,Returned,1,Joseph Williams,South,Cricket Bat,Sports
+712,2026-05-26,6000.0,Completed,5,Jacqueline Goodman,East,Cricket Bat,Sports
+717,2025-06-21,6000.0,Cancelled,5,Megan Simmons,North,Cricket Bat,Sports
+720,2026-03-22,2400.0,Completed,2,Patrick Stewart,Central,Cricket Bat,Sports
+724,2025-06-27,4800.0,Completed,4,Alex Adams,East,Cricket Bat,Sports
+730,2026-04-12,4800.0,Returned,4,Lynn Howard,South,Cricket Bat,Sports
+753,2026-03-03,4800.0,Returned,4,Daniel Garcia,North,Cricket Bat,Sports
+759,2025-12-28,1200.0,Cancelled,1,David Yoder,Central,Cricket Bat,Sports
+781,2025-11-10,4800.0,Completed,4,Felicia Burnett,Central,Cricket Bat,Sports
+800,2025-09-21,6000.0,Completed,5,Mark Moyer,Central,Cricket Bat,Sports
+816,2025-07-28,2400.0,Returned,2,David Davis,South,Cricket Bat,Sports
+820,2025-07-18,4800.0,Returned,4,Brandon Elliott,South,Cricket Bat,Sports
+849,2026-02-24,4800.0,Completed,4,William Munoz,West,Cricket Bat,Sports
+853,2026-02-07,2400.0,Completed,2,David Aguirre,West,Cricket Bat,Sports
+857,2025-10-18,2400.0,Returned,2,Alex Adams,East,Cricket Bat,Sports
+877,2026-04-02,2400.0,Completed,2,Diane Collins,Central,Cricket Bat,Sports
+893,2026-04-30,2400.0,Cancelled,2,Nathan Walker,Central,Cricket Bat,Sports
+899,2025-10-10,3600.0,Cancelled,3,Meghan Walker,North,Cricket Bat,Sports
+907,2025-12-15,3600.0,Completed,3,Christopher Harvey,East,Cricket Bat,Sports
+933,2025-10-02,4800.0,Completed,4,Ashley Nelson,North,Cricket Bat,Sports
+943,2026-04-27,6000.0,Completed,5,Kathryn Smith,Central,Cricket Bat,Sports
+960,2025-06-28,4800.0,Cancelled,4,Laurie Matthews,West,Cricket Bat,Sports
+970,2025-12-12,4800.0,Completed,4,Eric Smith,East,Cricket Bat,Sports
+989,2025-11-01,2400.0,Completed,2,Stephanie James,South,Cricket Bat,Sports
+990,2025-10-08,4800.0,Completed,4,Lindsay Flores,East,Cricket Bat,Sports
+991,2025-06-17,6000.0,Completed,5,Nicole Becker,North,Cricket Bat,Sports
+995,2026-03-11,4800.0,Completed,4,Travis Alexander,West,Cricket Bat,Sports
+20,2026-01-12,3250.0,Completed,5,Stephanie James,South,Football,Sports
+27,2026-01-18,650.0,Returned,1,Jennifer Brown,West,Football,Sports
+28,2025-06-08,3250.0,Cancelled,5,Eric Jones,North,Football,Sports
+33,2025-07-28,650.0,Completed,1,Michelle Leach,East,Football,Sports
+41,2025-09-29,1300.0,Completed,2,Trevor Ellis,Central,Football,Sports
+49,2026-03-09,3250.0,Completed,5,James Holder,West,Football,Sports
+64,2026-04-12,1950.0,Completed,3,John Ramirez,Central,Football,Sports
+65,2025-11-18,2600.0,Completed,4,Jessica Miranda,North,Football,Sports
+75,2025-07-15,1950.0,Returned,3,Chelsea Jones,North,Football,Sports
+81,2026-03-23,1950.0,Completed,3,Tracy Mcdonald,East,Football,Sports
+104,2026-03-19,2600.0,Returned,4,Robert Garcia,Central,Football,Sports
+110,2026-04-20,3250.0,Completed,5,Ashley Ellis,South,Football,Sports
+111,2025-10-13,3250.0,Completed,5,Debra Cooke,South,Football,Sports
+123,2026-01-06,650.0,Completed,1,Barbara Perez,East,Football,Sports
+125,2026-05-17,2600.0,Returned,4,Lindsay Flores,East,Football,Sports
+128,2026-05-03,650.0,Cancelled,1,Stephanie Boyle,East,Football,Sports
+136,2026-05-15,1950.0,Completed,3,David Aguirre,West,Football,Sports
+142,2026-02-21,1950.0,Cancelled,3,Joseph Munoz,North,Football,Sports
+148,2025-11-14,1950.0,Returned,3,Hector Hall,Central,Football,Sports
+155,2025-10-30,3250.0,Cancelled,5,Keith Turner,West,Football,Sports
+161,2025-10-01,1950.0,Returned,3,Danielle Rivera,South,Football,Sports
+168,2025-09-12,1300.0,Cancelled,2,Scott Thompson,Central,Football,Sports
+182,2025-09-17,3250.0,Completed,5,Renee Weiss,West,Football,Sports
+188,2025-12-02,3250.0,Completed,5,Sean Morgan,East,Football,Sports
+204,2025-08-25,1300.0,Completed,2,Patricia House,Central,Football,Sports
+211,2026-03-08,3250.0,Completed,5,Richard Scott,North,Football,Sports
+229,2025-11-08,650.0,Completed,1,Rose Parks,Central,Football,Sports
+237,2025-11-12,1300.0,Returned,2,Kyle Morris,South,Football,Sports
+246,2025-10-22,1950.0,Completed,3,Donna Cardenas,Central,Football,Sports
+265,2026-05-11,1300.0,Completed,2,Jared Higgins,North,Football,Sports
+272,2026-04-08,2600.0,Completed,4,Karina Friedman,Central,Football,Sports
+278,2026-01-29,650.0,Completed,1,Bryan Mcbride,Central,Football,Sports
+295,2026-05-06,1300.0,Completed,2,Kelsey Adams,East,Football,Sports
+307,2026-03-09,3250.0,Cancelled,5,Julia Richards,South,Football,Sports
+326,2025-12-27,650.0,Completed,1,Scott Roberson,North,Football,Sports
+341,2025-11-11,2600.0,Returned,4,Richard Russell,South,Football,Sports
+354,2025-06-03,3250.0,Returned,5,Travis Alexander,West,Football,Sports
+355,2025-09-22,3250.0,Completed,5,Joseph Williams,South,Football,Sports
+358,2025-12-02,650.0,Completed,1,Eric Smith,East,Football,Sports
+369,2025-06-28,1300.0,Completed,2,Hannah Stanley,North,Football,Sports
+374,2026-05-15,1300.0,Completed,2,Kevin Rose,West,Football,Sports
+375,2025-10-25,1300.0,Completed,2,John Miles,South,Football,Sports
+385,2026-04-30,1300.0,Cancelled,2,Matthew Allen,South,Football,Sports
+387,2025-12-24,1300.0,Returned,2,Eddie Jones,Central,Football,Sports
+389,2026-04-30,1950.0,Returned,3,Tammy House,North,Football,Sports
+394,2025-10-25,1300.0,Completed,2,Nathan Walker,Central,Football,Sports
+414,2025-09-20,1950.0,Completed,3,Darrell Jones,North,Football,Sports
+438,2026-04-28,2600.0,Completed,4,Dana Berg,North,Football,Sports
+443,2026-01-01,2600.0,Completed,4,Caitlin Holland,North,Football,Sports
+461,2026-05-14,1950.0,Returned,3,Timothy Arnold,South,Football,Sports
+477,2025-08-13,1950.0,Cancelled,3,Shelby Mcconnell,East,Football,Sports
+479,2025-11-04,1950.0,Completed,3,Bryan Mcbride,Central,Football,Sports
+480,2026-03-15,2600.0,Cancelled,4,Matthew Allen,South,Football,Sports
+486,2025-09-13,1300.0,Completed,2,Dwayne Smith,West,Football,Sports
+492,2025-12-07,2600.0,Completed,4,Nicholas Davis,East,Football,Sports
+499,2026-03-22,2600.0,Completed,4,Christopher Harvey,East,Football,Sports
+506,2025-10-05,650.0,Completed,1,Michelle Leach,East,Football,Sports
+520,2025-07-22,3250.0,Completed,5,James Rodgers,East,Football,Sports
+527,2025-08-24,2600.0,Completed,4,Nicholas Long,South,Football,Sports
+543,2026-04-30,1300.0,Completed,2,Chelsea Jones,North,Football,Sports
+567,2025-08-17,3250.0,Completed,5,James Thomas,West,Football,Sports
+576,2025-07-19,650.0,Cancelled,1,Joseph Williams,South,Football,Sports
+602,2025-12-19,650.0,Completed,1,Dana Berg,North,Football,Sports
+606,2026-03-14,1950.0,Cancelled,3,David Aguirre,West,Football,Sports
+626,2025-09-14,1300.0,Returned,2,Evelyn Diaz,West,Football,Sports
+634,2026-03-11,3250.0,Returned,5,Timothy Arnold,South,Football,Sports
+654,2026-01-31,1300.0,Completed,2,Heather Gordon,South,Football,Sports
+662,2026-04-18,650.0,Completed,1,Jason Cannon,East,Football,Sports
+665,2025-10-10,1300.0,Cancelled,2,Julie Myers,Central,Football,Sports
+670,2025-12-26,3250.0,Returned,5,Shelby Garcia,Central,Football,Sports
+674,2025-10-30,2600.0,Completed,4,Joseph Williams,South,Football,Sports
+675,2025-07-25,1950.0,Completed,3,Adam Moss,Central,Football,Sports
+687,2026-02-14,3250.0,Completed,5,Evelyn Diaz,West,Football,Sports
+703,2025-06-05,3250.0,Completed,5,Nathan Walker,Central,Football,Sports
+714,2025-08-20,650.0,Cancelled,1,Jason Martin,North,Football,Sports
+718,2026-05-07,1300.0,Returned,2,Joseph Gonzalez,South,Football,Sports
+733,2025-07-09,1300.0,Returned,2,Maria Maldonado,North,Football,Sports
+742,2025-10-21,1300.0,Completed,2,Heather Gordon,South,Football,Sports
+743,2026-04-03,650.0,Completed,1,Chelsea Jones,North,Football,Sports
+747,2026-03-11,2600.0,Returned,4,David Diaz,North,Football,Sports
+767,2026-04-09,1300.0,Completed,2,James Norton,East,Football,Sports
+808,2025-11-01,3250.0,Completed,5,Russell Rangel,North,Football,Sports
+810,2025-12-31,3250.0,Completed,5,Sean Lewis,East,Football,Sports
+822,2025-11-17,1300.0,Completed,2,David Crawford,West,Football,Sports
+825,2025-10-08,650.0,Completed,1,Debra Cooke,South,Football,Sports
+828,2025-08-15,3250.0,Completed,5,Natalie Kennedy,South,Football,Sports
+845,2026-05-17,1950.0,Completed,3,Alyssa Maxwell,Central,Football,Sports
+851,2026-03-12,1300.0,Returned,2,James Thomas,West,Football,Sports
+852,2026-02-20,2600.0,Completed,4,James Holder,West,Football,Sports
+867,2025-11-01,650.0,Completed,1,Kristen Sanchez,East,Football,Sports
+881,2026-05-20,1950.0,Completed,3,Megan Le,East,Football,Sports
+889,2026-01-09,3250.0,Completed,5,Chelsea Jones,North,Football,Sports
+904,2026-05-28,1950.0,Completed,3,James Cannon,South,Football,Sports
+909,2025-11-15,1300.0,Completed,2,Christopher Little,North,Football,Sports
+919,2025-10-25,1950.0,Completed,3,Eddie Jones,Central,Football,Sports
+920,2025-07-23,1300.0,Returned,2,Michael Ruiz,South,Football,Sports
+923,2025-12-22,650.0,Completed,1,Adam Moss,Central,Football,Sports
+925,2026-03-19,650.0,Returned,1,Sierra Cooper,South,Football,Sports
+934,2025-10-25,1300.0,Completed,2,Megan Boyd,West,Football,Sports
+939,2025-10-16,3250.0,Returned,5,Jennifer Proctor,East,Football,Sports
+948,2026-04-27,2600.0,Completed,4,Cheryl Jones,South,Football,Sports
+963,2025-07-19,3250.0,Completed,5,Sean Lewis,East,Football,Sports
+971,2026-04-12,3250.0,Cancelled,5,Erin Williams,South,Football,Sports
+973,2025-07-29,3250.0,Cancelled,5,Valerie Parker,West,Football,Sports
+997,2026-05-30,2600.0,Completed,4,Karina Friedman,Central,Football,Sports
+998,2025-10-13,3250.0,Completed,5,Randy Jones,West,Football,Sports
