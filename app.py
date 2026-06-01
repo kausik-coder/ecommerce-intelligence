@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
-from db_connect import get_engine
 
 st.set_page_config(
     page_title="E-Commerce Sales Intelligence",
@@ -10,18 +9,9 @@ st.set_page_config(
     layout="wide"
 )
 
-engine = get_engine()
-
 @st.cache_data
 def load_orders():
-    df = pd.read_sql("""
-        SELECT o.order_id, o.order_date, o.amount, o.status, o.quantity,
-               c.name AS customer, c.region,
-               p.name AS product, p.category
-        FROM orders o
-        JOIN customers c ON o.customer_id = c.customer_id
-        JOIN products p ON o.product_id = p.product_id
-    """, engine)
+    df = pd.read_csv("data/orders.csv")
     df["order_date"] = pd.to_datetime(df["order_date"])
     return df
 
@@ -38,12 +28,10 @@ forecast  = load_forecast()
 churn     = load_churn()
 completed = orders[orders["status"] == "Completed"].copy()
 
-# ── Header ──────────────────────────────────────────
 st.title("🛒 E-Commerce Sales Intelligence Platform")
 st.markdown("**Power BI + Python + MySQL** | Built by Kausik")
 st.divider()
 
-# ── KPI Cards ───────────────────────────────────────
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("💰 Total Revenue",    f"₹{completed['amount'].sum():,.0f}")
 k2.metric("📦 Total Orders",     f"{len(completed):,}")
@@ -52,7 +40,6 @@ k4.metric("⚠️ High Churn Risk",  f"{(churn['churn_risk']=='High').sum()} cus
 
 st.divider()
 
-# ── Row 1 ────────────────────────────────────────────
 col1, col2 = st.columns(2)
 
 with col1:
@@ -78,7 +65,6 @@ with col2:
     )
     st.plotly_chart(fig2, use_container_width=True)
 
-# ── Row 2 ────────────────────────────────────────────
 col3, col4 = st.columns(2)
 
 with col3:
@@ -118,7 +104,6 @@ with col4:
     )
     st.plotly_chart(fig4, use_container_width=True)
 
-# ── Churn Table ──────────────────────────────────────
 st.divider()
 st.subheader("🧾 High-Risk Churn Customers")
 high_risk = churn[churn["churn_risk"] == "High"][[
@@ -127,7 +112,6 @@ high_risk = churn[churn["churn_risk"] == "High"][[
 ]].sort_values("churn_probability", ascending=False).head(20)
 st.dataframe(high_risk, use_container_width=True)
 
-# ── Region Filter ────────────────────────────────────
 st.divider()
 st.subheader("🌍 Sales by Region")
 region = st.selectbox("Select Region", ["All"] + sorted(orders["region"].unique().tolist()))
